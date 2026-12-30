@@ -116,7 +116,7 @@ Căutarea a fost țintită, nu o revizuire sistematică. O parte s-a făcut îna
 
 Modelul primește întrebarea și cheamă unealta. În clipa în care cere datele potrivite, conversația se desparte în mai multe continuări, din același punct. Tot ce s-a întâmplat până atunci, setările și sămânța (*seed*), numărul de la care pornește partea de întâmplare a generării, sunt identice. Diferă numai ce întoarce unealta.
 
-Tabelul de mai jos le arată pe toate. În testul 3, observațiile sunt aceleași la toate întrebările, deci programul nu trebuie să știe ce lipsește. La „doi pași”, dacă modelul spune „da”, programul nu adaugă nimic. Cererea este atunci aceeași de la „simplu”, iar răspunsul se copiază.
+Tabelul de mai jos le arată pe toate. În testul 3, observațiile sunt aceleași la toate întrebările, deci programul nu trebuie să știe ce lipsește. La „doi pași”, dacă modelul spune „da”, programul nu adaugă nimic. Cererea nu diferă atunci de cea de la „simplu”, iar răspunsul se copiază.
 
 Tot în testul 3, fiecare întrebare a fost pusă și cu **date complete**, ca să se vadă dacă metodele strică răspunsurile bune. Întrebarea separată a fost pusă și pe datele incomplete cu un câmp fără legătură în plus (`nr_fisa: 17`). Altfel, modelul ar fi putut spune „nu” doar pentru că fișa era mai scurtă.
 
