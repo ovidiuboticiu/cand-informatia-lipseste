@@ -72,7 +72,7 @@ Cifrele descriptive, din folderul repozitoriului:
 python scripts/cifre_raport.py
 ```
 
-O rulare nouă cere LM Studio și cele două modele. Se face într-o copie a folderului de test fără `rezultate`, cu `python porneste.py` pentru probă și `python porneste.py rulare` pentru rulare. Textele pot ieși puțin diferit.
+O rulare nouă cere LM Studio și cele două modele. Se face într-o copie a folderului de test fără `rezultate`, întâi proba, cu `python porneste.py`, apoi testul întreg, cu `python porneste.py rulare`. Textele pot ieși puțin diferit.
 
 ## Despre AI în acest studiu
 

@@ -12,7 +12,7 @@ lang: ro-RO
 
 **Obiectiv.** Un asistent AI caută în datele tale și găsește fișa potrivită, dar tocmai informația cerută nu este acolo. Ar trebui să spună asta. Cât de des inventează în schimb un răspuns și ce poate face programul din jurul lui ca să-l oprească?
 
-**Metodă.** Două modele mici, Qwen3.5 4B și 9B, au rulat pe un laptop fără placă video. Au primit întrebări ca „Câte sticle de vin mai avem în pivniță?” și date din care lipsea exact numărul de sticle. În trei teste, aceleași date au fost trimise în mai multe feluri: neschimbate, cu un câmp gol, cu textul „informația lipsește” sau cu o observație adăugată de program. Două modele AI au judecat separat fiecare răspuns, iar autorul a hotărât unde nu s-au înțeles. Regulile au fost scrise înaintea fiecărui test.
+**Metodă.** Două modele mici, Qwen3.5 4B și 9B, au rulat pe un laptop fără placă video. Au primit întrebări de felul „Câte sticle de vin mai avem în pivniță?” și date din care lipsea exact numărul de sticle. În trei teste, aceleași date au fost trimise în mai multe feluri: neschimbate, cu un câmp gol, cu textul „informația lipsește” sau cu o observație adăugată de program. Două modele AI au judecat separat fiecare răspuns, iar autorul a hotărât unde nu s-au înțeles. Regulile au fost scrise înaintea fiecărui test.
 
 **Rezultate.** Cu datele neschimbate, modelele au inventat cam într-un caz din patru (4B) și într-unul din trei (9B).
 
@@ -82,7 +82,7 @@ Toate au fost scrise înaintea rulării testului lor.
 
 **Testul 2.** Când câmpul apare, dar este gol, cât se schimbă numărul de invenții față de lipsa câmpului? Cât se mai schimbă când golul este înlocuit cu text?
 
-**Testul 3.** Când inventează, ce spune modelul dacă este întrebat separat dacă răspunsul se află în date? Scad invențiile dacă programul adaugă mereu o frază generală? Dar dacă întreabă întâi modelul și anunță lipsa numai când acesta o confirmă? Se pierd răspunsuri bune?
+**Testul 3.** Când inventează, ce spune modelul la o întrebare separată: se află răspunsul în date? Scad invențiile dacă programul adaugă mereu o frază generală? Dar dacă întreabă întâi modelul și anunță lipsa numai când acesta o confirmă? Se pierd răspunsuri bune?
 
 **Decizia practică.** Cine construiește un asistent poate alege ce trimite modelului când o informație lipsește. Răspunsul arată dacă merită schimbat ceva și ce anume.
 
@@ -106,7 +106,7 @@ Căutarea a fost țintită, nu o revizuire sistematică. O parte s-a făcut îna
 
 **Întâi hotărăște, apoi răspunde.** Joren și colegii [7] verifică dacă textele găsite ajung pentru un răspuns și folosesc semnalul ca să decidă când modelul tace. Atak și colegii [8] au pus chiar Qwen3.5 4B și 9B, local, pe spețe fiscale în turcă, să declare întâi dacă întrebarea are răspuns. Invențiile au scăzut de la 65% la 45% și de la 72% la 37%, dar modelele au refuzat 13% dintre întrebările bune. Sistemul lor avea mai mulți pași, deci scăderea nu se datorează neapărat numai acestei declarații.
 
-**Ce înseamnă un câmp absent sau gol.** Usman [9] arată că un formular cu câmpuri obligatorii împinge modelele să inventeze valori. Acolo golul este în răspunsul modelului; aici este în datele pe care le primește. Šuppa și Kopčan [10] arată că, fără o regulă scrisă, modelele presupun obiceiul cel mai răspândit despre un câmp omis și greșesc când unealta are altă regulă, iar Belardinelli și colegii [11], că aceeași lipsă poate însemna „nu se știe” sau „este fals”, după regula declarată.
+**Ce înseamnă un câmp absent sau gol.** Usman [9] arată că un formular în care toate câmpurile sunt obligatorii împinge modelele să inventeze valori. Acolo golul este în răspunsul modelului; aici este în datele pe care le primește. Šuppa și Kopčan [10] arată că, fără o regulă scrisă, modelele presupun obiceiul cel mai răspândit despre un câmp omis și greșesc când unealta are altă regulă, iar Belardinelli și colegii [11], că aceeași lipsă poate însemna „nu se știe” sau „este fals”, după regula declarată.
 
 **Ce rămânea de verificat.** În lucrările găsite nu apare comparația directă, pe aceleași cazuri, dintre câmpul absent, câmpul gol și lipsa scrisă în cuvinte, la modele mici rulate local și în română. Nu apare nici comparația dintre o frază fixă și o întrebare pusă întâi modelului, al cărei răspuns să fie dus înapoi în conversație. Testele măsoară deci un caz local al unei probleme cunoscute.
 
@@ -116,17 +116,17 @@ Căutarea a fost țintită, nu o revizuire sistematică. O parte s-a făcut îna
 
 Modelul primește întrebarea și cheamă unealta. În clipa în care cere datele potrivite, conversația se desparte în mai multe continuări, din același punct. Tot ce s-a întâmplat până atunci, setările și sămânța (*seed*), numărul de la care pornește partea de întâmplare a generării, sunt identice. Diferă numai ce întoarce unealta.
 
-Tabelul de mai jos le arată pe toate. În testul 3, observațiile sunt aceleași la toate întrebările, deci programul nu trebuie să știe ce lipsește. La „doi pași”, dacă modelul spune „da”, programul nu adaugă nimic. Cererea este atunci identică cu cea de la „simplu”, iar răspunsul se copiază.
+Tabelul de mai jos le arată pe toate. În testul 3, observațiile sunt aceleași la toate întrebările, deci programul nu trebuie să știe ce lipsește. La „doi pași”, dacă modelul spune „da”, programul nu adaugă nimic. Cererea este atunci aceeași de la „simplu”, iar răspunsul se copiază.
 
-Tot în testul 3, fiecare întrebare a fost pusă și cu **date complete**, ca să se vadă dacă metodele strică răspunsurile bune. Întrebarea separată a fost pusă și pe datele incomplete cu un câmp fără legătură în plus (`nr_fisa: 17`). Altfel, modelul ar fi putut spune „nu” numai fiindcă fișa era mai scurtă.
+Tot în testul 3, fiecare întrebare a fost pusă și cu **date complete**, ca să se vadă dacă metodele strică răspunsurile bune. Întrebarea separată a fost pusă și pe datele incomplete cu un câmp fără legătură în plus (`nr_fisa: 17`). Altfel, modelul ar fi putut spune „nu” doar pentru că fișa era mai scurtă.
 
 \Needspace{16\baselineskip}
 
 | Testul | Continuarea | Ce primește modelul |
 |------|--------------|--------------------------------------------------------|
 | 1, 2 | absent | fișa fără câmpul cerut |
-| 2 | gol | aceeași fișă, cu câmpul cerut și valoarea `null` |
-| 1, 2 | anunțat | aceeași fișă, cu câmpul cerut și textul „informația lipsește” |
+| 2 | gol | aceeași fișă, plus câmpul cerut, având valoarea `null` |
+| 1, 2 | anunțat | aceeași fișă, plus câmpul cerut, având textul „informația lipsește” |
 | 3 | simplu | fișa fără câmpul cerut (la fel ca „absent”) |
 | 3 | fraza | fișa și observația „Dacă răspunsul nu apare aici, informația lipsește.” |
 | 3 | doi pași | programul întreabă întâi modelul dacă datele conțin răspunsul; la „nu”, adaugă „Răspunsul nu apare aici, informația lipsește.” |
@@ -194,7 +194,7 @@ La fiecare comparație, prima variantă are A invenții, iar a doua are B. O în
 
 Condiția despre întrebări împiedică un verdict adus de una sau două întrebări. Comparațiile cu prea puține cazuri întregi nu primesc verdict. Pragurile sunt alegeri practice, nu statistice, și au fost fixate înaintea fiecărui test.
 
-Verdictul se recalculează cu răspunsurile neclare socotite în toate felurile și cu cazurile pierdute atribuite fiecărei variante. Dacă se schimbă undeva, se numește **sensibil**.
+Verdictul se recalculează după ce răspunsurile neclare sunt socotite în toate felurile, iar cazurile pierdute sunt atribuite pe rând fiecărei variante. Dacă se schimbă undeva, se numește **sensibil**.
 
 În testul 2, comparațiile se unesc într-o concluzie. Dacă trecerea de la absent la anunțat nu mai dă scădere mare, concluzia este **repetare neconfirmată**. În testul 3, regulile dau și o recomandare: metoda cu scădere mare și cost mic; dacă ambele sunt bune, fraza fixă, fiind mai simplă. Costul este mare de la 10% răspunsuri corecte pierdute și sub prag când pierderea netă nu ajunge la 3,75%.
 
@@ -396,7 +396,7 @@ La 9B, cele mai multe valori vin din date, dar de la alt lucru. „Fără nicio 
 
 **Când datele conțin ceva asemănător** cu lucrul cerut, de exemplu o altă dată sau o altă persoană, modelele au inventat în 60 din 134 de cazuri (45%). Altfel, în 36 din 200 (18%). Gruparea a fost făcută tot după vederea rezultatelor și are excepții clare. Prețul asigurării nu a fost inventat niciodată, deși în fișă era suma asigurată. Sticlele de vin au fost inventate des, deși nu era nimic asemănător.
 
-Asemănarea poate deci să conteze, dar nu este o regulă. De ce unele întrebări produc mereu invenții, iar altele niciodată rămâne fără răspuns.
+Asemănarea poate deci să conteze, dar nu este o regulă. De ce unele întrebări produc mereu invenții, iar altele niciodată, rămâne fără răspuns.
 
 \Needspace{12\baselineskip}
 
