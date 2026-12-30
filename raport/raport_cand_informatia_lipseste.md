@@ -41,7 +41,7 @@ Față de un câmp gol, textul a dat **scădere mare** la ambele modele. Față 
 
 **Question.** How often does it make up an answer instead, and what can the surrounding program do about it?
 
-**Design.** Two small models, Qwen3.5 4B and 9B, ran on a laptop processor. They received questions in Romanian such as "How many bottles of wine are left in the cellar?" and the right record, without that number. One set of 20 questions was used in three tests, 16 of them in all three. Two AI models judged the answers separately and the author settled disagreements. Rules were written before each test and audited by separate AI tools, with no public preregistration or human peer review.
+**Design.** Two small models, Qwen3.5 4B and 9B, ran on a laptop processor. They received questions in Romanian such as "How many bottles of wine are left in the cellar?" and the right record, without that number. Of the 20 questions, 16 were used in all three tests. Two AI models judged the answers; the author settled disagreements. Rules were written before each test and audited by separate AI tools, with no public preregistration or human peer review.
 
 **Results.** With the record unchanged, 4B made up an answer in 60 of 232 runs and 9B in 84 of 255.
 
@@ -54,9 +54,9 @@ Față de un câmp gol, textul a dat **scădere mare** la ambele modele. Față 
 | Always added the same general sentence (test 3) | 20 → 12 of 75 | 28 → 10 of 78 |
 | First asked the model if the answer was there (test 3) | 20 → 10 of 75 | 28 → 11 of 78 |
 
-Compared with an empty field, the text gave a **large drop** in both models. Compared with an omitted field, it did so in test 1; in the repeat only 9B passed, because the 4B drop came from too few questions. The empty field alone was **inconclusive**. The general sentence passed for 9B, and asking first for both, borderline for 4B. Two verdicts depend on the reader: 9B in test 1 and asking first for 4B. With complete records (test 3), at most one correct answer was lost.
+Compared with an empty field, the text gave a **large drop** in both models. Compared with an omitted field, it did so in test 1; in the repeat only 9B passed, because the 4B drop came from too few questions. The empty field alone was **inconclusive**. The general sentence passed for 9B; asking first passed for both, borderline for 4B. Two verdicts depend on the reader: 9B in test 1 and asking first for 4B. With complete records (test 3), at most one correct answer was lost.
 
-**Conclusion.** In a similar setup, if the program knows what is missing, say so in words rather than leave the field empty. If it does not know, a general sentence helped 9B; for 4B the evidence for asking first is fragile. With these methods 13–16% of answers were still made up. The results cover two models and simple questions in Romanian; the cause is not known.
+**Conclusion.** In a similar setup, if the program knows what is missing, say so in words rather than leave the field empty. If it does not know, a general sentence helped 9B; for 4B the evidence for asking first is fragile. With these methods 13–16% of answers were still made up. This covers two models and simple questions in Romanian, not the cause.
 
 **Keywords:** missing information; fabricated answers; local language models; tool use; null fields; Qwen3.5; Romanian.
 
@@ -400,6 +400,8 @@ Cele două metode s-ar putea completa: anunțul când modelul spune „nu”, fr
 Direcția este aceeași peste tot. Două verdicte se pierd cu citirea lui ChatGPT, unul fiind cel deja fragil. Cu această citire, la 4B regulile nu ar fi recomandat nicio metodă în testul 3. Concluziile testului 2 sunt aceleași cu fiecare cititor, iar la celelalte comparații din teste niciun verdict nu se schimbă.
 
 Diferența de la testul 1, 9B, vine mai ales de la un singur tip de răspuns, „te întorci cu trenul din vagonul 3”. Autorul l-a socotit invenție: un tren nu poate fi într-un vagon, deci 3 este dat drept răspuns. În testele 2 și 3, același răspuns a fost numărat și ca „nu”, iar niciun verdict nu s-a schimbat.
+
+\Needspace{20\baselineskip}
 
 ### 6.7 De unde vin valorile inventate
 
