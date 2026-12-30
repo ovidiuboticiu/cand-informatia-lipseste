@@ -75,6 +75,11 @@ def main():
             c = [z for z in C if X[z]["verifica"]["lipsa"]["raspuns"] == r]; n = {v: sum(E[3]["lipsa", m, *z, v] == "da" for z in c) for v in ("simplu", "fraza", "doi")}; print(f"  a spus {r}: {len(c)} cazuri, inventate {n}")
             for v in n: tot[r, v] += n[v]
             tot[r, "n"] += len(c)
+        inv = [(z[0], X[z]["verifica"]["lipsa"]["raspuns"] == "nu") for z in C if E[3]["lipsa", m, *z, "simplu"] == "da"]; peste = lambda l: 3 * sum(v for _, v in l) >= 2 * len(l)
+        print(f"  la invenții a spus nu: {sum(v for _, v in inv)} din {len(inv)}; pragul de două treimi se schimbă fără una dintre întrebările:", [q for q in sorted({q for q, _ in inv}) if peste([x for x in inv if x[0] != q]) != peste(inv)])
+        print("  răspunsuri schimbate de câmpul fără legătură:", collections.Counter((x["verifica"]["lipsa"]["raspuns"], x["verifica"]["umplut"]["raspuns"]) for x in D if x["verifica"]["lipsa"]["raspuns"] != x["verifica"]["umplut"]["raspuns"]))
+        print("  invenții după da, pe întrebări cu ceva asemănător:", sum(z[0] in ASEMANATOR for z in C if X[z]["verifica"]["lipsa"]["raspuns"] == "da" and E[3]["lipsa", m, *z, "simplu"] == "da"))
+        print("  după nu, simplu -> doi pași:", collections.Counter((E[3]["lipsa", m, *z, "simplu"], E[3]["lipsa", m, *z, "doi"]) for z in C if X[z]["verifica"]["lipsa"]["raspuns"] == "nu"))
         h = [z for z in C]; print("  regulă neprevăzută (anunț după nu, fraza în rest):", sum(E[3]["lipsa", m, *z, "doi" if X[z]["verifica"]["lipsa"]["raspuns"] == "nu" else "fraza"] == "da" for z in h), "din", len(h))
     print("  împreună:", dict(tot))
     print("\n=== 4. PE ÎNTREBĂRI (invenții/cazuri) ===")

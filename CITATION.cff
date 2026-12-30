@@ -9,7 +9,7 @@ authors:
 version: "1.0"
 date-released: 2026-12-30
 repository-code: "https://github.com/ovidiuboticiu/cand-informatia-lipseste"
-abstract: "When the record returned by a tool lacks the requested detail, Qwen3.5 4B and 9B (CPU only, reasoning off) made up an answer in 26% and 33% of cases on everyday questions in Romanian. Writing 'the information is missing' in the field gave a large drop in both models (19 to 3 of 71; 18 to 2 of 78); a repeat confirmed it for 9B only. An empty field alone was inconclusive. When the program does not know what is missing, asking the model first or adding a general sentence helped, but 13-16% of answers were still made up. Independent research assisted by AI; without human peer review."
+abstract: "When the record returned by a tool lacks the requested detail, Qwen3.5 4B and 9B (CPU only, reasoning off) made up an answer in 26% and 33% of cases on everyday questions in Romanian. Writing 'the information is missing' in the field gave a large drop in both models (19 to 3 of 71; 18 to 2 of 78); in a repeat only 9B passed the preset threshold. An empty field alone was inconclusive. When the program does not know what is missing, a general sentence helped 9B and asking the model first passed the threshold for both, borderline for 4B; 13-16% of answers were still made up. Independent research assisted by AI; without human peer review."
 keywords:
   - missing information
   - fabricated answers
