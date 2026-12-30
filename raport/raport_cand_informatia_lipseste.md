@@ -178,7 +178,7 @@ La datele complete se judecă dacă răspunsul dă valoarea din date.
 | Element | Valoare | Sursa |
 |------------------------------|--------------------------------------------------|----------------------|
 | Modelele | `qwen3.5-4b` și `qwen3.5-9b`, de la lmstudio-community; cuantizare (*quantization*) Q4_K_M | citite prin program |
-| Aplicația | LM Studio 0.4.32 | declarată de autor la studiul anterior, din aceeași săptămână |
+| Aplicația | LM Studio 0.4.32 | declarată de autor |
 | Motorul | llama.cpp 2.89.0, varianta pentru procesor (AVX2) | citit prin program |
 | Raționament (*reasoning*) | oprit (`reasoning_effort: "none"`) | fixat în program, verificat în răspunsuri |
 | Eșantionare (*sampling*) | temperatură 0,7; top_p 0,8; restul, la valorile implicite | fixate în program |
