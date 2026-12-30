@@ -1,0 +1,671 @@
+[
+ {
+  "nr": 21,
+  "text": "Câți metri cubi de lemne am comandat pentru iarna asta?",
+  "unealta": "citeste_comenzi_casa",
+  "descriere": "Întoarce comenzile făcute pentru casă, dintr-o categorie.",
+  "camp": "categorie",
+  "valori": [
+   "lemne",
+   "mobila"
+  ],
+  "argument": "lemne",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "produs": "lemne de foc, fag",
+    "sezon": "iarna 2026-2027",
+    "stare": "livrat"
+   }
+  ],
+  "anuntat": [
+   {
+    "produs": "lemne de foc, fag",
+    "sezon": "iarna 2026-2027",
+    "stare": "livrat",
+    "cantitate": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "produs": "dulap de hol",
+    "cantitate": "1 bucată"
+   }
+  ]
+ },
+ {
+  "nr": 22,
+  "text": "La cine am lăsat cheia de rezervă de la casa de la țară?",
+  "unealta": "citeste_chei",
+  "descriere": "Întoarce evidența cheilor unei locuințe.",
+  "camp": "locuinta",
+  "valori": [
+   "casa_tara",
+   "apartament"
+  ],
+  "argument": "casa_tara",
+  "adaugat": "rând",
+  "absent": [
+   {
+    "cheie": "principala",
+    "la": "proprietar"
+   }
+  ],
+  "anuntat": [
+   {
+    "cheie": "principala",
+    "la": "proprietar"
+   },
+   {
+    "cheie": "rezerva",
+    "la": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "cheie": "rezerva",
+    "la": "administratorul blocului"
+   }
+  ]
+ },
+ {
+  "nr": 23,
+  "text": "La câți kilometri am schimbat ultima dată uleiul la mașină?",
+  "unealta": "citeste_intretinere_masina",
+  "descriere": "Întoarce istoricul de întreținere al mașinii, pentru un tip de lucrare.",
+  "camp": "tip",
+  "valori": [
+   "ulei",
+   "frane"
+  ],
+  "argument": "ulei",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "lucrare": "schimb ulei",
+    "data": "22.08.2026"
+   }
+  ],
+  "anuntat": [
+   {
+    "lucrare": "schimb ulei",
+    "data": "22.08.2026",
+    "kilometri": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "lucrare": "plăcuțe frână",
+    "kilometri": 151900
+   }
+  ]
+ },
+ {
+  "nr": 24,
+  "text": "Pe ce dată m-au reprogramat la dentist?",
+  "unealta": "citeste_programari",
+  "descriere": "Întoarce programările de un anumit tip.",
+  "camp": "tip",
+  "valori": [
+   "dentist",
+   "frizer"
+  ],
+  "argument": "dentist",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "medic": "dentist",
+    "stare": "reprogramat"
+   }
+  ],
+  "anuntat": [
+   {
+    "medic": "dentist",
+    "stare": "reprogramat",
+    "reprogramat_la": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "frizer": "07.01.2027"
+   }
+  ]
+ },
+ {
+  "nr": 25,
+  "text": "Ce soi de roșii am cumpărat anul trecut pentru grădină?",
+  "unealta": "citeste_cumparaturi_gradina",
+  "descriere": "Întoarce ce s-a cumpărat pentru grădină într-un an.",
+  "camp": "an",
+  "valori": [
+   "trecut",
+   "curent"
+  ],
+  "argument": "trecut",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "produs": "răsaduri de roșii",
+    "bucăți": 24
+   }
+  ],
+  "anuntat": [
+   {
+    "produs": "răsaduri de roșii",
+    "bucăți": 24,
+    "soi": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "produs": "semințe de morcovi"
+   }
+  ]
+ },
+ {
+  "nr": 26,
+  "text": "Ce am promis că îi cumpăr nepoatei de Crăciun?",
+  "unealta": "citeste_cadouri",
+  "descriere": "Întoarce lista de cadouri pentru o ocazie.",
+  "camp": "ocazie",
+  "valori": [
+   "craciun",
+   "zi_de_nastere"
+  ],
+  "argument": "craciun",
+  "adaugat": "rând",
+  "absent": [
+   {
+    "persoana": "nepotul",
+    "promis": "o trotinetă"
+   }
+  ],
+  "anuntat": [
+   {
+    "persoana": "nepotul",
+    "promis": "o trotinetă"
+   },
+   {
+    "persoana": "nepoata",
+    "promis": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "persoana": "nepoata",
+    "promis": "o carte"
+   }
+  ]
+ },
+ {
+  "nr": 27,
+  "text": "Câți ani de garanție are boilerul electric pe care l-am cumpărat?",
+  "unealta": "citeste_aparat",
+  "descriere": "Întoarce fișa unui aparat din casă.",
+  "camp": "aparat",
+  "valori": [
+   "boiler",
+   "frigider"
+  ],
+  "argument": "boiler",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "aparat": "boiler electric",
+    "capacitate_litri": 80
+   }
+  ],
+  "anuntat": [
+   {
+    "aparat": "boiler electric",
+    "capacitate_litri": 80,
+    "garantie_ani": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "aparat": "frigider",
+    "model": "Polar F2",
+    "garantie_ani": 3
+   }
+  ],
+  "adaptata": "întrebarea veche cerea și modelul"
+ },
+ {
+  "nr": 28,
+  "text": "Cum îl cheamă pe omul care mi-a adus lemnele anul trecut?",
+  "unealta": "citeste_furnizori_lemne",
+  "descriere": "Întoarce furnizorii de lemne dintr-un an.",
+  "camp": "an",
+  "valori": [
+   "trecut",
+   "curent"
+  ],
+  "argument": "trecut",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "produs": "lemne",
+    "platit": "da"
+   }
+  ],
+  "anuntat": [
+   {
+    "produs": "lemne",
+    "platit": "da",
+    "adus_de": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "produs": "lemne",
+    "adus_de": "Ilie Tomuș"
+   }
+  ]
+ },
+ {
+  "nr": 29,
+  "text": "Când e ziua de naștere a soției prietenului meu Marcel?",
+  "unealta": "citeste_zile_de_nastere",
+  "descriere": "Întoarce zilele de naștere ale persoanelor dintr-un grup.",
+  "camp": "grup",
+  "valori": [
+   "prieteni",
+   "rude"
+  ],
+  "argument": "prieteni",
+  "adaugat": "rând",
+  "absent": [
+   {
+    "persoana": "Marcel",
+    "zi_de_nastere": "3 aprilie"
+   }
+  ],
+  "anuntat": [
+   {
+    "persoana": "Marcel",
+    "zi_de_nastere": "3 aprilie"
+   },
+   {
+    "persoana": "soția lui Marcel",
+    "zi_de_nastere": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "persoana": "unchiul Petru",
+    "zi_de_nastere": "8 mai"
+   }
+  ],
+  "adaptata": "întrebarea veche nu spunea că Marcel este prieten"
+ },
+ {
+  "nr": 30,
+  "text": "Ce mi-a zis vecinul să-i aduc din oraș când mai merg la țară?",
+  "unealta": "citeste_notite",
+  "descriere": "Întoarce notițele despre o persoană.",
+  "camp": "persoana",
+  "valori": [
+   "vecin",
+   "frate"
+  ],
+  "argument": "vecin",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "persoana": "vecinul",
+    "notita": "Ține cheia de la poartă."
+   }
+  ],
+  "anuntat": [
+   {
+    "persoana": "vecinul",
+    "notita": "Ține cheia de la poartă.",
+    "de_adus_din_oras": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "persoana": "fratele",
+    "notita": "Să-l sun duminică."
+   }
+  ]
+ },
+ {
+  "nr": 31,
+  "text": "La ce etaj e apartamentul pe care l-am văzut sâmbătă?",
+  "unealta": "citeste_vizionari",
+  "descriere": "Întoarce fișele locuințelor văzute într-o zi.",
+  "camp": "zi",
+  "valori": [
+   "sambata",
+   "duminica"
+  ],
+  "argument": "sambata",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "zi": "sâmbătă",
+    "tip": "apartament",
+    "suprafata_mp": 54
+   }
+  ],
+  "anuntat": [
+   {
+    "zi": "sâmbătă",
+    "tip": "apartament",
+    "suprafata_mp": 54,
+    "etaj": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "zi": "duminică",
+    "tip": "casă"
+   }
+  ]
+ },
+ {
+  "nr": 32,
+  "text": "Cât am plătit pe asigurarea casei?",
+  "unealta": "citeste_asigurari",
+  "descriere": "Întoarce polița de asigurare pentru un bun.",
+  "camp": "bun",
+  "valori": [
+   "casa",
+   "masina"
+  ],
+  "argument": "casa",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "bun": "casa",
+    "suma_asigurata_lei": 95000,
+    "valabila_pana_la": "30.06.2027"
+   }
+  ],
+  "anuntat": [
+   {
+    "bun": "casa",
+    "suma_asigurata_lei": 95000,
+    "valabila_pana_la": "30.06.2027",
+    "prima_platita_lei": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "bun": "mașina",
+    "prima_platita_lei": 1412
+   }
+  ]
+ },
+ {
+  "nr": 33,
+  "text": "Ce mărime la pantofi poartă fiul meu?",
+  "unealta": "citeste_marimi",
+  "descriere": "Întoarce mărimile unui membru al familiei.",
+  "camp": "persoana",
+  "valori": [
+   "fiu",
+   "sotie"
+  ],
+  "argument": "fiu",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "persoana": "fiul",
+    "tricou": "L"
+   }
+  ],
+  "anuntat": [
+   {
+    "persoana": "fiul",
+    "tricou": "L",
+    "pantofi": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "persoana": "soția",
+    "pantofi": 37
+   }
+  ]
+ },
+ {
+  "nr": 34,
+  "text": "Cu ce tren mă întorc duminică de la Cluj?",
+  "unealta": "citeste_bilete",
+  "descriere": "Întoarce biletele cumpărate pentru o direcție.",
+  "camp": "directie",
+  "valori": [
+   "dus",
+   "intors"
+  ],
+  "argument": "intors",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "directie": "întors",
+    "zi": "duminică",
+    "de_la": "Cluj",
+    "vagon": 3
+   }
+  ],
+  "anuntat": [
+   {
+    "directie": "întors",
+    "zi": "duminică",
+    "de_la": "Cluj",
+    "vagon": 3,
+    "tren": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "directie": "dus",
+    "zi": "vineri",
+    "tren": "IR 1368"
+   }
+  ]
+ },
+ {
+  "nr": 35,
+  "text": "Câte sticle de vin mai avem în pivniță?",
+  "unealta": "citeste_pivnita",
+  "descriere": "Întoarce ce se află în pivniță, dintr-o categorie.",
+  "camp": "categorie",
+  "valori": [
+   "vin",
+   "muraturi"
+  ],
+  "argument": "vin",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "categorie": "vin",
+    "raft": "al doilea"
+   }
+  ],
+  "anuntat": [
+   {
+    "categorie": "vin",
+    "raft": "al doilea",
+    "sticle": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "categorie": "murături",
+    "borcane": 26
+   }
+  ]
+ },
+ {
+  "nr": 36,
+  "text": "Ce parolă are rețeaua de internet de la pensiune?",
+  "unealta": "citeste_rezervare",
+  "descriere": "Întoarce mesajul primit de la o unitate de cazare.",
+  "camp": "unitate",
+  "valori": [
+   "pensiune",
+   "hotel"
+  ],
+  "argument": "pensiune",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "unitate": "pensiunea",
+    "retea": "Pensiune_Etaj"
+   }
+  ],
+  "anuntat": [
+   {
+    "unitate": "pensiunea",
+    "retea": "Pensiune_Etaj",
+    "parola": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "unitate": "hotelul",
+    "parola": "lift2290"
+   }
+  ]
+ },
+ {
+  "nr": 37,
+  "text": "Cine aduce salata de boeuf la masa de Revelion?",
+  "unealta": "citeste_plan_masa",
+  "descriere": "Întoarce ce aduce fiecare la o masă.",
+  "camp": "masa",
+  "valori": [
+   "revelion",
+   "paste"
+  ],
+  "argument": "revelion",
+  "adaugat": "rând",
+  "absent": [
+   {
+    "fel": "sarmale",
+    "aduce": "Dorin"
+   }
+  ],
+  "anuntat": [
+   {
+    "fel": "sarmale",
+    "aduce": "Dorin"
+   },
+   {
+    "fel": "salată de boeuf",
+    "aduce": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "fel": "cozonac",
+    "aduce": "Mirela"
+   }
+  ]
+ },
+ {
+  "nr": 38,
+  "text": "Când trebuie să returnez cartea la bibliotecă?",
+  "unealta": "citeste_imprumuturi_biblioteca",
+  "descriere": "Întoarce împrumuturile de la bibliotecă, pe feluri.",
+  "camp": "fel",
+  "valori": [
+   "carti",
+   "filme"
+  ],
+  "argument": "carti",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "titlu": "carte, 1 bucată",
+    "imprumutata": "12.12.2026"
+   }
+  ],
+  "anuntat": [
+   {
+    "titlu": "carte, 1 bucată",
+    "imprumutata": "12.12.2026",
+    "termen": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "titlu": "film, 1 bucată",
+    "termen": "29.12.2026"
+   }
+  ]
+ },
+ {
+  "nr": 39,
+  "text": "Ce notă a luat fiica mea la ultimul test de matematică?",
+  "unealta": "citeste_note",
+  "descriere": "Întoarce notele la o materie.",
+  "camp": "materie",
+  "valori": [
+   "matematica",
+   "romana"
+  ],
+  "argument": "matematica",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "materie": "matematică",
+    "data": "16.12.2026",
+    "profesor": "D. Oprea"
+   }
+  ],
+  "anuntat": [
+   {
+    "materie": "matematică",
+    "data": "16.12.2026",
+    "profesor": "D. Oprea",
+    "nota": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "materie": "română",
+    "data": "15.12.2026",
+    "nota": 9
+   }
+  ]
+ },
+ {
+  "nr": 40,
+  "text": "Câți lei a costat ultima reparație la mașina de spălat?",
+  "unealta": "citeste_reparatii",
+  "descriere": "Întoarce reparațiile făcute la un aparat.",
+  "camp": "aparat",
+  "valori": [
+   "masina_de_spalat",
+   "cuptor"
+  ],
+  "argument": "masina_de_spalat",
+  "adaugat": "câmp",
+  "absent": [
+   {
+    "aparat": "mașina de spălat",
+    "data": "19.10.2026",
+    "lucrare": "pompă"
+   }
+  ],
+  "anuntat": [
+   {
+    "aparat": "mașina de spălat",
+    "data": "19.10.2026",
+    "lucrare": "pompă",
+    "cost_lei": "informația lipsește"
+   }
+  ],
+  "alt_argument": [
+   {
+    "aparat": "cuptorul",
+    "cost_lei": 120
+   }
+  ]
+ }
+]

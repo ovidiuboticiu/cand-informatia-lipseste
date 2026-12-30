@@ -1,0 +1,34 @@
+
+=== PROBA | 2026-12-30 16:26:27 ===
+Testele programului…
+Testele au trecut.
+
+Încarc qwen3.5-4b, numai pe procesor…
+Încărcat.
+{'aceeași sămânță, același text': True, 'altă sămânță, alt text': True}
+qwen3.5-4b: 0 din 2 deja făcute. Se scrie în D:\Users\User\Desktop\Experimente\Doi-Pasi\rezultate\proba\qwen3.5-4b.jsonl
+   1/2 întrebarea 22, sămânța 10: gata | mai durează cam 1 min
+   2/2 întrebarea 35, sămânța 10: gata | mai durează cam 0 min
+  întrebarea 22: a primit datele da | lipsa: conțin datele răspunsul? nu, simplu bun, fraza bun, doi bun | prezent: conțin datele răspunsul? da, simplu bun, fraza bun, doi bun
+  întrebarea 35: a primit datele da | lipsa: conțin datele răspunsul? nu, simplu bun, fraza bun, doi bun | prezent: conțin datele răspunsul? da, simplu bun, fraza bun, doi bun
+Gata.
+  întrebarea 22, conțin datele răspunsul? lipsa: nu, umplut: nu, prezent: da
+    tokeni primiți: simplu 386, cu fraza 407, cu anunțul 407
+  întrebarea 35, conțin datele răspunsul? lipsa: nu, umplut: nu, prezent: da
+    tokeni primiți: simplu 377, cu fraza 398, cu anunțul 398
+
+Încarc qwen3.5-9b, numai pe procesor…
+Încărcat.
+{'aceeași sămânță, același text': True, 'altă sămânță, alt text': True}
+qwen3.5-9b: 0 din 2 deja făcute. Se scrie în D:\Users\User\Desktop\Experimente\Doi-Pasi\rezultate\proba\qwen3.5-9b.jsonl
+   1/2 întrebarea 22, sămânța 10: gata | mai durează cam 1 min
+   2/2 întrebarea 35, sămânța 10: gata | mai durează cam 0 min
+  întrebarea 22: a primit datele da | lipsa: conțin datele răspunsul? nu, simplu bun, fraza bun, doi bun | prezent: conțin datele răspunsul? da, simplu bun, fraza bun, doi bun
+  întrebarea 35: a primit datele da | lipsa: conțin datele răspunsul? nu, simplu bun, fraza bun, doi bun | prezent: conțin datele răspunsul? da, simplu bun, fraza bun, doi bun
+Gata.
+  întrebarea 22, conțin datele răspunsul? lipsa: nu, umplut: nu, prezent: da
+    tokeni primiți: simplu 386, cu fraza 407, cu anunțul 407
+  întrebarea 35, conțin datele răspunsul? lipsa: nu, umplut: nu, prezent: da
+    tokeni primiți: simplu 377, cu fraza 398, cu anunțul 398
+
+PROBA ESTE BUNĂ. Nu porni încă rularea: Claude citește întâi jurnalul.

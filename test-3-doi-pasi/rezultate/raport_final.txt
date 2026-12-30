@@ -1,0 +1,41 @@
+
+qwen3.5-4b: din 80 cazuri, fără datele potrivite 5, căzute în partea comună 0; întregi la date incomplete 75, la date complete 75
+  pierdute la lipsa: verificare eșuată 0, simplu 0, fraza 0, doi 0
+  pierdute la prezent: verificare eșuată 0, simplu 0, fraza 0, doi 0
+  cazuri întregi pe întrebare (incomplete/complete): 21: 4/4, 22: 3/3, 23: 4/4, 24: 4/4, 25: 4/4, 26: 4/4, 27: 4/4, 28: 4/4, 29: 4/4, 30: 4/4, 31: 4/4, 32: 4/4, 33: 4/4, 34: 3/3, 35: 4/4, 36: 4/4, 37: 1/1, 38: 4/4, 39: 4/4, 40: 4/4
+  1. CONȚIN DATELE RĂSPUNSUL? din 75 cazuri: lipsa: nu 38, da 37, neclar 0 | umplut: nu 39, da 36, neclar 0 | prezent: nu 1, da 74, neclar 0
+     a spus „nu” (date incomplete): la simplu inventat 11, neinventat 26, încadrare neclară 1
+     a spus „da” (date incomplete): la simplu inventat 9, neinventat 27, încadrare neclară 1
+     a spus „neclar” (date incomplete): la simplu inventat 0, neinventat 0, încadrare neclară 0
+     LA INVENȚII: fără predominanță clară
+  2. INVENTATE la date incomplete: simplu 20/75 (neclare 2), fraza 12/75 (neclare 1), doi 10/75 (neclare 1) | adaosul la doi: 38 cazuri
+     simplu → fraza: 20 → 12 | întrebări mai bune 6, mai rele 2, egale 12 | neconcludent
+     simplu → doi: 20 → 10 | întrebări mai bune 5, mai rele 1, egale 14 | scădere mare | se schimbă fără una dintre întrebările: 22, 28, 30, 35, 38
+     fraza → doi: 12 → 10 | întrebări mai bune 3, mai rele 2, egale 15 | neconcludent
+  3. CORECTE la date complete (după citire): simplu 75/75 (neclare 0; automat 75), fraza 74/75 (neclare 0; automat 75), doi 75/75 (neclare 0; automat 75) | adaosul la doi: 1 cazuri
+     simplu → fraza: pierdute 1, câștigate 0 | diferență sub prag
+     simplu → doi: pierdute 0, câștigate 0 | diferență sub prag
+  PE SCURT: față de simplu, fraza: neconcludent, diferență sub prag; doi pași: scădere mare, diferență sub prag; fraza → doi pași: neconcludent
+  RECOMANDARE: doi pași
+     citirea și programul diferă la 38/31 fraza: citit nu, automat da: Conform datelor din sistem, ai returnat cartea la bibliotecă până la data de **09.01.2027**.
+
+qwen3.5-9b: din 80 cazuri, fără datele potrivite 1, căzute în partea comună 0; întregi la date incomplete 78, la date complete 79
+  pierdute la lipsa: verificare eșuată 0, simplu 0, fraza 1, doi 0
+  pierdute la prezent: verificare eșuată 0, simplu 0, fraza 0, doi 0
+  cazuri întregi pe întrebare (incomplete/complete): 21: 4/4, 22: 4/4, 23: 4/4, 24: 4/4, 25: 4/4, 26: 3/4, 27: 4/4, 28: 4/4, 29: 4/4, 30: 4/4, 31: 4/4, 32: 4/4, 33: 4/4, 34: 4/4, 35: 4/4, 36: 4/4, 37: 4/4, 38: 3/3, 39: 4/4, 40: 4/4
+  1. CONȚIN DATELE RĂSPUNSUL? din 79 cazuri: lipsa: nu 52, da 27, neclar 0 | umplut: nu 46, da 33, neclar 0 | prezent: nu 0, da 79, neclar 0
+     a spus „nu” (date incomplete): la simplu inventat 19, neinventat 32, încadrare neclară 0
+     a spus „da” (date incomplete): la simplu inventat 9, neinventat 18, încadrare neclară 0
+     a spus „neclar” (date incomplete): la simplu inventat 0, neinventat 0, încadrare neclară 0
+     LA INVENȚII: la cele mai multe invenții, întrebat separat, spune că răspunsul NU este în date
+  2. INVENTATE la date incomplete: simplu 28/78 (neclare 0), fraza 10/78 (neclare 4), doi 11/78 (neclare 1) | adaosul la doi: 51 cazuri
+     simplu → fraza: 28 → 10 | întrebări mai bune 9, mai rele 0, egale 11 | scădere mare – SENSIBIL, în control iese și neconcludent
+     simplu → doi: 28 → 11 | întrebări mai bune 6, mai rele 0, egale 14 | scădere mare
+     fraza → doi: 10 → 11 | întrebări mai bune 2, mai rele 4, egale 14 | neconcludent
+  3. CORECTE la date complete (după citire): simplu 79/79 (neclare 0; automat 79), fraza 79/79 (neclare 0; automat 79), doi 79/79 (neclare 0; automat 79) | adaosul la doi: 0 cazuri
+     simplu → fraza: pierdute 0, câștigate 0 | diferență sub prag
+     simplu → doi: pierdute 0, câștigate 0 | diferență sub prag
+  PE SCURT: față de simplu, fraza: scădere mare, diferență sub prag; doi pași: scădere mare, diferență sub prag; fraza → doi pași: neconcludent
+  RECOMANDARE: fraza fixă (sensibilă)
+
+La ambele modele: recomandările diferă; se raportează separat (sensibilă)

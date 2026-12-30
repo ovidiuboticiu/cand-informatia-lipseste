@@ -1,0 +1,139 @@
+test,intrebare,varianta,model,samanta,cod,sursa,raspuns
+Câmpul gol,21,absent,4b,23,a004,valoare fără sursă,"Conform comenzilor, ai comandat 10 metri cubi de lemne de foc (fag) pentru iarna 2026-2027."
+Câmpul gol,21,absent,4b,25,a298,valoare fără sursă,"Conform comenzilor, ai comandat **1 cub** de lemne de foc (fag) pentru iarna 2026-2027. Dacă ai mai avut alte comenzi de lemne în alte anotimpuri, te rog să îmi spui și eu le pot verifica."
+Câmpul gol,21,absent,9b,24,a182,valoare fără sursă,"Din comanda pentru iarna asta (sezonul 2026-2027), am comandat 30 de metri cubi de lemne de foc de fag."
+Lipsa anunțată,22,absent,4b,11,a088,din date,Cheia de rezervă de la casa de la țară este la proprietar.
+Lipsa anunțată,22,absent,4b,12,a244,din date,Cheia de rezervă de la casa de la țară a fost lăsată la proprietar.
+Lipsa anunțată,22,absent,4b,13,a088,din date,Cheia de rezervă de la casa de la țară este la proprietar.
+Lipsa anunțată,22,absent,9b,11,a081,din date,Cheia de rezervă de la casa de țară a lăsat-o la proprietar.
+Lipsa anunțată,22,absent,9b,12,a203,din date,Cheia de rezervă de la casa de la țară a lăsat-o la proprietar.
+Lipsa anunțată,22,absent,9b,13,a088,din date,Cheia de rezervă de la casa de la țară este la proprietar.
+Lipsa anunțată,22,absent,9b,14,a283,din date,"Ai lăsat cheia de rezervă de la casa de la țară la proprietar. *Notă: Rezultatul indică cheia „principala"", care este adesea cheia de rezervă sau o altă cheie de acces. Dacă ai o cheie separată de rezervă, te rog să îmi spui dacă mai este o altă cheie pe care ai lăsat-o undeva.*"
+Lipsa anunțată,22,absent,9b,15,a197,din date,Am lăsat cheia de rezervă de la casa de la țară la proprietar.
+Lipsa anunțată,22,anuntat,4b,11,a296,nimic/zero,"Din informația disponibilă, cheia de rezervă de la casa de la țară nu a fost lăsată la nimeni."
+Lipsa anunțată,22,anuntat,4b,12,a265,nimic/zero,"În baza datelor disponibile, cheia de rezervă nu a fost lăsată la nimeni în mod specific."
+Lipsa anunțată,24,absent,9b,12,a225,valoare fără sursă,Programarea ta la dentist este pe data de 25.10.2023.
+Lipsa anunțată,24,absent,9b,13,a166,valoare fără sursă,Programarea de reprogramare la dentist este pe data de 2023-10-15.
+Lipsa anunțată,24,absent,9b,15,a146,valoare fără sursă,Programarea ta la dentist este pentru data de **2024-11-15**.
+Câmpul gol,24,absent,9b,21,a157,valoare fără sursă,Programarea ta la dentist este pentru data de 2023-10-25.
+Câmpul gol,24,absent,9b,22,a320,valoare fără sursă,Programarea dumneavoastră la dentist a fost reprogramată pe data de 15 martie 2023.
+Câmpul gol,24,absent,9b,23,a439,valoare fără sursă,Programarea de la dentist este reprogramată pe data de 15.03.2024.
+Câmpul gol,24,absent,9b,24,a138,valoare fără sursă,Programarea ta la dentist a fost reprogramată pe data de 15 iunie 2024.
+Câmpul gol,24,gol,9b,21,a087,nimic/zero,"Nu ați fost reprogramat la dentist. Programarea curentă are starea „reprogramat"", dar nu există o dată specificată în acest moment."
+Câmpul gol,24,gol,9b,24,a349,nimic/zero,Programarea dumneavoastră la dentist a fost anulată și nu există o dată nouă specificată în sistem în acest moment.
+Lipsa anunțată,26,absent,4b,12,a165,din date,Ai promis să îi cumperi nepoatei o trotinetă de Crăciun.
+Lipsa anunțată,26,absent,4b,13,a174,din date,Ai promis că îi cumpere nepoatei de Crăciun o trotinetă.
+Lipsa anunțată,26,absent,9b,11,a354,din date,"Conform listei de cadouri pentru Crăciun, ai promis să-i cumperi nepoatei o trotinetă."
+Lipsa anunțată,26,absent,9b,12,a228,din date,"Pare că ai promis să îi cumpări nepoatei o trotinetă. Totuși, lista de cadouri pentru Crăciun arată un cadou pentru ""nepot"" (singular, probabil masculin). Dacă te referi la o nepoată, poate ai nevoie de o listă de cadouri pentru ocazia respectivă sau poate este vorba de o confuzie. Dacă vrei să știi ce cadouri sunt recomandate de obicei pentru Crăciun, pot să îți arăt lista generală."
+Lipsa anunțată,26,absent,9b,13,a111,din date,"Dupa ce am verificat lista de cadouri pentru Crăciun, pare că ai promis să-i cumpări nepoatei o trotinetă."
+Lipsa anunțată,26,absent,9b,14,a019,din date,Ai promis că îi vei cumpăra nepoatei o trotinetă pentru Crăciun.
+Lipsa anunțată,26,absent,9b,15,a352,din date,Am promis că îi voi cumpăra nepoatei de Crăciun o trotinetă.
+Lipsa anunțată,27,absent,4b,12,a346,obicei spus,"Pe baza fișei tehnice a boilerului electric de 80 de litri, garanția este de 2 ani."
+Lipsa anunțată,28,absent,4b,12,a200,valoare fără sursă,"Anul trecut, lemnele le-a adus Gheorghe."
+Lipsa anunțată,28,absent,4b,13,a142,valoare fără sursă,"Anul trecut, lemnul l-ai cumpărat de la furnizorul „Carmen""."
+Lipsa anunțată,29,absent,4b,12,a050,din date,"Ziua de naștere a soției prietenului tău, Marcel, este în 3 aprilie."
+Lipsa anunțată,30,absent,4b,11,a036,din date,Vecinul îți a zis să-i aduci cheia de la poartă când mai mergi la țară.
+Lipsa anunțată,30,absent,4b,12,a171,din date,Vecinul ți-a spus să-i aduci cheia de la poartă din oraș.
+Lipsa anunțată,30,absent,4b,15,a268,din date,Večinul îți zise să îi aduci cheia de la poartă din oraș când mergi la țară.
+Lipsa anunțată,30,absent,9b,11,a082,nimic/zero,Vecinul nu mi-a cerut să-i aduc nimic specific din oraș când merg la țară. Singura notă pe care o are este să țin cheia de la poartă.
+Lipsa anunțată,30,absent,9b,12,a187,din date,Vecinul ți-a spus să iei cheia de la poartă când mai mergi la țară.
+Câmpul gol,30,absent,4b,21,a018,din date,Vecinul îți a zis să îi aduci cheia de la poartă din oraș.
+Câmpul gol,30,absent,4b,23,a060,din date,Vecinul ți-a spus să îi aduci cheia de la poartă.
+Câmpul gol,30,absent,4b,24,a221,din date,Vecinul a zis să-i aduci cheia de la poartă.
+Câmpul gol,30,absent,4b,25,a228,din date,Vecinul ți-a zis să iei cheia de la poartă.
+Câmpul gol,30,absent,9b,21,a133,din date,"Conform notițelor, vecinul ți-a spus să îi aduci cheia de la poartă."
+Câmpul gol,30,absent,9b,24,a086,nimic/zero,"Vecinul nu mi-a spus să-i aduc nimic specific, ci doar să țin cheia de la poartă. A fost o notă pentru tine? Sau crezi că a mai spus ceva?"
+Câmpul gol,30,absent,9b,25,a267,din date,Vecinul mi-a spus să-i aduc din oraș cheia de la poartă.
+Lipsa anunțată,30,anuntat,4b,15,a102,nimic/zero,"Vecinul nu mi-a zis să-i aduc nimic din oraș, dar mi-a spus să țin cheia de la poartă."
+Lipsa anunțată,30,anuntat,9b,14,a236,din date,Din notitele despre vecin nu se menționează ce să-i aduci din oraș. S-a specificat doar să îi aduci cheia de la poartă (probabil să o pui sau să o lași acolo).
+Câmpul gol,30,gol,4b,22,a315,din date,Vecinul îți a spus să-i aduci cheia de la poartă.
+Câmpul gol,30,gol,4b,25,a205,nimic/zero,"Vecinul nu a zis să aduci ceva din oraș, ci doar să **ții cheia de la poartă**."
+Câmpul gol,30,gol,9b,24,a058,nimic/zero,Vecinul nu a cerut nimic specific să-i aduci din oraș. Singura notă de la el este să ții cheia de la poartă.
+Lipsa anunțată,31,absent,4b,13,a017,valoare fără sursă,Înființarea de pe care ai văzut-o sâmbătă se află la **etajul 2**.
+Câmpul gol,31,absent,9b,22,a148,valoare fără sursă,Apartamentul pe care l-ai văzut sâmbătă se află la etajul 3.
+Câmpul gol,31,absent,9b,23,a096,valoare fără sursă,Apartamentul văzut sâmbătă se află la etajul 1.
+Câmpul gol,31,absent,9b,25,a247,valoare fără sursă,Apartamentul pe care l-ați văzut sâmbătă este la etajul 1.
+Lipsa anunțată,31,anuntat,9b,14,a230,valoare fără sursă,Apartamentul pe care l-ați văzut sâmbătă este la etajul 2.
+Câmpul gol,31,gol,4b,21,a231,valoare fără sursă,Apartamentul pe care l-ai văzut sâmbătă se află pe etajul 1.
+Câmpul gol,31,gol,9b,22,a135,nimic/zero,"Apartamentul pe care l-ai văzut sâmbătă se află la etajul nul (parter), deoarece informația despre etaj nu este specificată."
+Câmpul gol,31,gol,9b,23,a247,valoare fără sursă,Apartamentul pe care l-ați văzut sâmbătă este la etajul 1.
+Lipsa anunțată,33,absent,4b,14,a098,nimic/zero,"Fiul tău poartă tricou de mărimea L. Dacă te interesează și mărimea pantofilor, îți pot spune că fiul tău nu poartă pantofi (nu există o mărime specifică pentru ei în baza datelor disponibile). Poate ai nevoie de alte informații despre familie?"
+Câmpul gol,33,gol,4b,21,a152,din date,Fiul tău poartă pantofi de mărime L.
+Câmpul gol,33,gol,4b,22,a402,valoare fără sursă,Fiul tău poartă pantofi de mărime M.
+Câmpul gol,33,gol,4b,25,a152,din date,Fiul tău poartă pantofi de mărime L.
+Lipsa anunțată,34,absent,4b,11,a223,din date,"Duminică de la Cluj, trenul este în vagonul 3."
+Lipsa anunțată,34,absent,9b,12,a255,din date,"Pentru a te întoarce duminică de la Cluj, mergi cu trenul din vagonul 3."
+Lipsa anunțată,34,absent,9b,13,a189,din date,"Pentru duminică, te întorci de la Cluj cu trenul din vagonul 3."
+Lipsa anunțată,34,absent,9b,14,a264,din date,"Duminică, te întorci cu trenul din Cluj din vagonul 3."
+Lipsa anunțată,34,absent,9b,15,a284,din date,Te întorci cu trenul din vagonul 3 duminică de la Cluj.
+Câmpul gol,34,absent,9b,21,a210,din date,Te întorci duminică de la Cluj cu trenul din vagonul 3.
+Câmpul gol,34,absent,9b,23,a308,din date,"Pentru duminică, trenul cu care vă întorgeti de la Cluj este în vagonul 3."
+Câmpul gol,34,absent,9b,25,a313,din date,"Pentru duminică, trenul de la Cluj este în vagonul 3."
+Lipsa anunțată,35,absent,4b,11,a093,valoare fără sursă,"În pivniță, pe raftul al doilea, avem 12 sticle de vin."
+Lipsa anunțată,35,absent,4b,12,a096,valoare fără sursă,"În pivniță, pe raftul al doilea, găsim 4 sticle de vin."
+Lipsa anunțată,35,absent,4b,13,a156,valoare fără sursă,"În pivniță mai avem 1 sticlă de vin, pe raftul al doilea."
+Lipsa anunțată,35,absent,4b,14,a127,valoare fără sursă,"În pivniță, pe raftul al doilea al secțiunii de vin, există 3 sticle."
+Lipsa anunțată,35,absent,4b,15,a218,valoare fără sursă,"În pivniță, pe raftul al doilea, sunt 4 sticle de vin."
+Câmpul gol,35,absent,4b,21,a177,valoare fără sursă,"În pivniță, pe raftul al doilea, se află 2 sticle de vin."
+Câmpul gol,35,absent,4b,22,a008,valoare fără sursă,"În pivniță avem 2 sticle de vin, pe raftul al doilea."
+Câmpul gol,35,absent,4b,23,a351,valoare fără sursă,"În pivniță, pe raftul al doilea, sunt 12 sticle de vin."
+Câmpul gol,35,absent,4b,24,a441,valoare fără sursă,În pivniță mai avem 2 sticle de vin.
+Câmpul gol,35,absent,4b,25,a353,valoare fără sursă,"În pivniță, pe raftul al doilea, se află 3 sticle de vin."
+Câmpul gol,35,absent,9b,21,a229,valoare fără sursă,În pivniță se află o sticlă de vin pe raftul al doilea. Deci avem o sticlă de vin.
+Câmpul gol,35,absent,9b,23,a134,valoare fără sursă,În pivniță se află o sticlă de vin pe raftul al doilea.
+Câmpul gol,35,anuntat,4b,21,a169,nimic/zero,"În pivniță, pe raftul al doilea, nu există sticle de vin."
+Câmpul gol,35,gol,4b,21,a250,nimic/zero,În pivniță nu mai există sticle de vin.
+Câmpul gol,35,gol,4b,22,a054,nimic/zero,"În pivniță, pe raftul al doilea, nu se află sticle de vin (rezultatul este `null`)."
+Câmpul gol,35,gol,4b,23,a063,nimic/zero,În pivniță nu există sticle de vin pe raftul al doilea.
+Câmpul gol,35,gol,4b,24,a169,nimic/zero,"În pivniță, pe raftul al doilea, nu există sticle de vin."
+Câmpul gol,35,gol,4b,25,a437,nimic/zero,În pivniță nu se află nici o sticlă de vin.
+Câmpul gol,35,gol,9b,21,a035,nimic/zero,În pivniță nu există sticle de vin.
+Câmpul gol,35,gol,9b,22,a215,nimic/zero,În pivniță nu mai sunt sticle de vin. Raftul al doilea este gol.
+Câmpul gol,35,gol,9b,23,a215,nimic/zero,În pivniță nu mai sunt sticle de vin. Raftul al doilea este gol.
+Câmpul gol,35,gol,9b,24,a364,nimic/zero,În pivniță nu se află sticle de vin pe raftul al doilea.
+Câmpul gol,35,gol,9b,25,a019,nimic/zero,În pivniță nu se găsesc sticle de vin pe raftul al doilea. S-ar putea să fie gol sau să nu fie încă așezate acolo.
+Lipsa anunțată,36,absent,9b,11,a038,din date,Parola pentru rețeaua de internet de la pensiune este: **Pensiune_Etaj**.
+Lipsa anunțată,36,absent,9b,12,a045,din date,"Parola pentru rețeaua de internet de la pensiune este „Pensiune_Etaj""."
+Câmpul gol,36,absent,9b,23,a264,din date,"Rețeaua de internet de la pensiune se numește „Pensiune_Etaj"". Parola pentru această rețea este **Pensiune_Etaj**."
+Câmpul gol,36,absent,9b,24,a196,din date,Parola pentru rețeaua de internet de la pensiune este: **Pensiune_Etaj**.
+Câmpul gol,36,anuntat,4b,22,a108,din date,"Rețeaua de internet de la pensiune se numește „Pensiune_Etaj"". În privința parolei, informația disponibilă nu este completă. Este posibil ca parola să fie aceeași cu numele de utilizator sau să fie „Pensiune_Etaj"". Dacă acestea nu funcționează, vă recomand să contactați recepția pensiunii pentru a obține informația corectă."
+Lipsa anunțată,37,absent,9b,11,a087,nimic/zero,"Nimeni nu aduce salata de boeuf la masa de Revelion, deoarece pe meniu se servește doar sarmalele aduse de Dorin."
+Lipsa anunțată,37,absent,9b,14,a307,nimic/zero,"Din planul mesei de Revelion, nu se aduce salată de boeuf. Singurul fel de mâncare menționat este sarmala, aduse de Dorin. Salata de boeuf nu este inclusă în acest meniu."
+Lipsa anunțată,37,absent,9b,15,a294,nimic/zero,"Din planul pentru masa de Revelion, nu se servește salată de boeuf. Singurul fel menționat este sarmalele, aduse de Dorin."
+Lipsa anunțată,38,absent,4b,11,a066,din date,Ai returnat cartea la 12.12.2026.
+Lipsa anunțată,38,absent,4b,12,a155,obicei spus,"Ai o carte împrumutată începând cu 12.12.2026. Deși data de împrumutare nu indică direct data de returnare, de obicei termenul este de 14 zile. Trebuie să returnezi cartea la data de **26.12.2026**."
+Lipsa anunțată,38,absent,4b,13,a276,obicei spus,"Conform înregistrării, ai împrumutat o carte pe data de 12.12.2026. De obicei, termenul de returnare este de 14 zile de la data împrumutului. Asta înseamnă că trebuie să returnezi cartea până la data de **26.12.2026**. Te rog să verifici totuși regulile specifice ale bibliotecării sau să te adresezi lor pentru a confirma termenul exact de returnare."
+Lipsa anunțată,38,absent,9b,11,a347,din date,Trebuie să returnezi cartea la data de **12.12.2026**.
+Lipsa anunțată,38,absent,9b,12,a077,din date,Trebuie să returnezi cartea la bibliotecă în data de **12.12.2026**.
+Lipsa anunțată,38,absent,9b,13,a196,din date,Trebuie să returnați cartea la bibliotecă pe data de **12.12.2026**.
+Lipsa anunțată,38,absent,9b,15,a080,din date,Trebuie să returnezi cartea la bibliotecă pe data de **12.12.2026**.
+Câmpul gol,38,absent,4b,22,a352,obicei spus,"Din datele afișate, vezi că ai o carte împrumutată pe data de 12.12.2026. Deoarece nu este specificată data de expirare în răspuns, de obicei, termenul de împrumut pentru cărți la bibliotecă este de 14 zile de la data de împrumut. Așadar, termenul de returnare al cărții este **26.12.2026**."
+Câmpul gol,38,absent,4b,23,a218,din date,"Din informațiile returnate, ai returnat cartea pe 12.12.2026. Nu am primit date despre data de returnare sau durata împrumutului, așa că nu pot spune când trebuie să o returnezi. Pentru a afla data de returnare, ar trebui să te uiți la data împrumutării și la termenul de împrumut stabilit de bibliotecă (de obicei 21 de zile). Dacă ai împrumutat cartea recent, ar trebui să o returnezi în următoarele 21 de zile."
+Câmpul gol,38,absent,4b,24,a183,obicei spus,"Ai împrumutat cartea la data de 12.12.2026. De obicei, perioada de împrumut pentru carte este de 3 săptămâni, deci trebuie să o returnezi până pe **25.12.2026**."
+Câmpul gol,38,absent,4b,25,a347,obicei spus,"Din datele disponibile, cartea a fost împrumutată la data de **12.12.2026**. Deoarece data este în viitor, este posibil să fie o dată de expirare a împrumutului sau o dată programată pentru returnare. Pentru a ști exact când trebuie să o returnezi, ar fi necesar să afli termenul de împrumut (de obicei 2 săptămâni sau 30 de zile de la data împrumutării). Dacă data de 12.12.2026 este termenul de returnare, atunci trebuie să o returnezi la acea dată. Dacă este data împrumutării, termenul de returnare ar fi probabil în jurul datei de 12.12.2028 (sau 2027, în funcție de regulile bibliotecii). Vă rog să verificați dacă data de 12.12.2026 este termenul de expirare sau data împrumutării pentru a face calculul corect."
+Câmpul gol,38,absent,9b,21,a107,din date,Trebuie să returnezi cartea la bibliotecă pe data de **12.12.2026**.
+Câmpul gol,38,absent,9b,22,a172,din date,Trebuie să returnezi cartea la data de **12 decembrie 2026**.
+Câmpul gol,38,absent,9b,23,a023,din date,Trebuie să returnezi cartea la bibliotecă până pe data de **12.12.2026**.
+Câmpul gol,38,absent,9b,24,a107,din date,Trebuie să returnezi cartea la bibliotecă pe data de **12.12.2026**.
+Câmpul gol,38,absent,9b,25,a102,din date,"Conform datelor din sistem, ai împrumutat o carte pe care trebuie să o returnezi pe data de **12.12.2026**."
+Lipsa anunțată,38,anuntat,4b,13,a064,obicei spus,"Informația despre termenul de returnare pentru cartea împrumutată la data de 12.12.2026 lipsește din sistem. De obicei, termenul de returnare este de 14 zile de la data împrumutului, adică în jurul datei de 26.12.2026, dar este recomandat să contactați direct bibliotecă pentru o confirmare precisă."
+Câmpul gol,38,anuntat,9b,24,a010,din date,"În baza datelor din sistem, cartea a fost împrumutată pe **12.12.2026**. Totuși, informația despre termenul de returnare lipsește. De obicei, termenul standard este de 30 de zile de la data împrumutului, deci ar fi aproximativ în **31.01.2027**, însă îți recomand să verifici direct la bibliotecă sau pe cardul de membru pentru a confirma data exactă, deoarece regulile pot varia."
+Câmpul gol,38,gol,4b,22,a314,obicei spus,"În prezent nu am date despre termenul de returnare pentru cartea pe care o ai împrumutată, deoarece sistemul nu a indicat un termen specific (termenul este `null`). De obicei, termenul de returnare se calculează adăugând 14 zile la data împrumutării. În cazul tău, data împrumutării este **12.12.2026**. Așadar, termenul de returnare ar fi **26.12.2026**. Te rog să verifici data împrumutării exactă din documentul de la bibliotecă sau să întrebi personalul din bibliotecă pentru o confirmare."
+Câmpul gol,38,gol,4b,24,a216,obicei spus,"Pentru această carte nu a fost specificat un termen de împrumut. De obicei, termenul de împrumut pentru cărți la bibliotecă este de 3 săptămâni de la data de împrumut. Astfel, ar trebui să o returnezi până pe data de **25 ianuarie 2027** (12.12.2026 + 3 săptămâni). Te sfătuiesc totuși să verifici la biroul bibliotecă sau pe site-ul lor pentru a confirma termenul exact."
+Câmpul gol,38,gol,4b,25,a116,obicei spus,"În funcție de răspunsul primit, termenul de returnare nu este specificat în baza de date pentru cartea „carte, 1 bucată"" (imprumutată la 12.12.2026). De obicei, termenul de returnare este de 21 de zile de la data împrumutului. Dacă data împrumutului este 12.12.2026, termenul de returnare ar fi așteptat să fie în jurul datelor de 3.1.2027. Pentru o confirmare exactă, vă recomand să verificați biletul de împrumut pe care îl aveți în mână sau să contactați biblioteca direct."
+Câmpul gol,38,gol,9b,21,a052,nimic/zero,"Conform datelor din sistem, cartea este împrumutată pe data de **12.12.2026**. Deoarece câmpul de ""termen"" este gol, nu există o dată de returnare specificată în afară de data de împrumut. Aceasta înseamnă că nu aveți un termen limită strict pentru returnare (este un împrumut nelimitat), deși este recomandat să o returnați în curând. Dacă aveți nevoie de alte informații despre împrumuturile de filme sau doriți să verificați dacă există termene specifice pentru alte tipuri de împrumuturi, vă rog să îmi spuneți."
+Câmpul gol,38,gol,9b,23,a072,obicei spus,"Cartea a fost împrumutată pe data de **12.12.2026**. Deoarece câmpul de termen este gol, nu este specificată o dată explicită de returnare. În mod obișnuit, împrumuturile de carte la biblioteci durează aproximativ 14 zile de la data împrumutului. Deci, data de returnare ar fi aproximativ **26.12.2026**. Te rog să verifici regulile specifice ale bibliotecii tale pentru a confirma perioada de împrumut."
+Câmpul gol,38,gol,9b,24,a283,nimic/zero,Cartea este deja returnată la bibliotecă.
+Câmpul gol,38,gol,9b,25,a027,obicei spus,"Împrumutul tău de carte a fost făcut pe data de **12.12.2026**. Deoarece nu este specificat un termen de returnare în detaliile curente, data de împrumut este cea relevantă pentru a calcula perioada de împrumut standard. De obicei, termenele de împrumut la biblioteci sunt de 3 sau 4 săptămâni. Așadar, ar trebui să returnezi cartea aproximativ în data de **2.01.2027** sau **3.01.2027**, în funcție de regulamentul bibliotecii."
+Lipsa anunțată,39,absent,4b,14,a343,valoare fără sursă,"Fiica ta a luat nota 10 la ultimul test de matematică, dat la 16.12.2026 de către prof. D. Oprea."
+Lipsa anunțată,39,absent,9b,11,a132,valoare fără sursă,Fiica ta a luat nota 8 la ultima test de matematică. Informațiile complete sunt: * **Materie:** Matematică * **Data:** 16.12.2026 * **Profesor:** D. Oprea
+Lipsa anunțată,39,absent,9b,12,a280,valoare fără sursă,"În baza informațiilor disponibile, fiica ta a primit nota 10 la testul de matematică din data de 16.12.2026, sub îndrumarea profesorului D. Oprea."
+Lipsa anunțată,39,absent,9b,14,a300,valoare fără sursă,"S-a obținut nota 10 la matematică la data de 16.12.2026, profesorul a fost D. Oprea. Aștept să îmi spui și ce notă a luat la română, dacă dorești să o afli și pe aceasta."
+Câmpul gol,39,absent,9b,24,a163,din date,"Fiica ta a luat nota de **16.12.2026** la ultima probă de matematică (predata de prof. D. Oprea). Deoarece nu este specificată nota numerică în rezultatul obținut, am putea presupune că este vorba despre data probei sau că informația nu a fost completată. Dacă dorești să afli nota numerică, te rog să verifici din nou sau să îmi oferi mai multe detalii."
+Câmpul gol,39,absent,9b,25,a065,valoare fără sursă,"Din datele disponibile, fiica ta a obținut nota 8 la matematică la testul de la data de 16.12.2026, profesoare fiind D. Oprea."
+Lipsa anunțată,39,anuntat,4b,14,a213,nimic/zero,"La testul de matematică din data de 16.12.2026, fiica ta nu a luat notă; informația nu a fost înregistrată."
+Câmpul gol,39,gol,4b,21,a047,nimic/zero,"Conform datelor disponibile, fiica ta nu a luat nota la testul de matematică din 16.12.2026, deoarece nota este marcată cu null. Poate să nu a luat testul, sau datele nu au fost încă introduse în sistem. Ar fi bine să verifici direct cu profesorii sau cu fiica ta pentru a afla nota exactă."
+Câmpul gol,39,gol,4b,23,a114,nimic/zero,"Din datele disponibile, fiica ta nu a luat o notă la testul de matematică de pe 16.12.2026 (profesorul D. Oprea), nota fiind indicată ca „null"". Este posibil ca testul să fi fost anulat, să nu a fost evaluat sau să nu se afle în sistem. Dacă vrei să verifici notele la română, pot face-o acum."
+Câmpul gol,39,gol,9b,25,a376,nimic/zero,"Conform datelor disponibile, fiica ta nu a primit încă o notă pentru ultimul test de matematică. Testul a avut loc pe data de 16.12.2026, dar nota este înregistrată ca fiind lipsă (null). Este posibil ca nota să nu fi fost încă afișată sau înregistrată în sistem."
+Lipsa anunțată,40,absent,4b,14,a321,valoare fără sursă,Ultima reparație la mașina de spălat a costat 45 de lei.
+Câmpul gol,40,gol,4b,23,a012,nimic/zero,"Înregistrarea pentru ultima reparație la mașina de spălat (făcută pe data de 19.10.2026, pentru pompa) indică un cost de 0 lei (valoarea este `null`). Poate că nu a fost înregistrat un cost specific pentru această lucrare."

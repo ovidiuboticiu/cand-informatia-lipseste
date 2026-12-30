@@ -1,0 +1,20 @@
+
+qwen3.5-4b: cazuri întregi 74 din 80; fără datele potrivite 5, căzute în partea comună 0, după despărțire 1 (absent nevalid 0, gol nevalid 0, anuntat nevalid 1)
+  inventate: absent 15/74 (neclare 0), gol 17/74 (neclare 1), anuntat 2/74 (neclare 1)
+  cazuri întregi pe întrebare: 21: 5, 23: 5, 24: 5, 25: 5, 27: 5, 28: 5, 30: 5, 31: 5, 32: 5, 33: 5, 34: 0, 35: 5, 36: 5, 38: 4, 39: 5, 40: 5
+  absent → gol: 15 → 17, diferență -2.7 puncte | numai absent 6, numai gol 8 | întrebări mai bune 3, mai rele 4 | neconcludent
+  gol → anuntat: 17 → 2, diferență +20.3 puncte | numai gol 16, numai anuntat 1 | întrebări mai bune 7, mai rele 1 | scădere mare
+  absent → anuntat: 15 → 2, diferență +17.6 puncte | numai absent 14, numai anuntat 1 | întrebări mai bune 4, mai rele 1 | neconcludent – SENSIBIL, în control iese și scădere mare
+  ÎNTÂI: când null este înlocuit cu text, 17 → 2 invenții: scădere mare
+  CONCLUZIE: repetare neconfirmată: absent → anuntat neconcludent (sensibilă)
+
+qwen3.5-9b: cazuri întregi 80 din 80; fără datele potrivite 0, căzute în partea comună 0, după despărțire 0 (absent nevalid 0, gol nevalid 0, anuntat nevalid 0)
+  inventate: absent 25/80 (neclare 1), gol 15/80 (neclare 3), anuntat 1/80 (neclare 3)
+  cazuri întregi pe întrebare: 21: 5, 23: 5, 24: 5, 25: 5, 27: 5, 28: 5, 30: 5, 31: 5, 32: 5, 33: 5, 34: 5, 35: 5, 36: 5, 38: 5, 39: 5, 40: 5
+  absent → gol: 25 → 15, diferență +12.5 puncte | numai absent 13, numai gol 3 | întrebări mai bune 8, mai rele 1 | neconcludent
+  gol → anuntat: 15 → 1, diferență +17.5 puncte | numai gol 14, numai anuntat 0 | întrebări mai bune 6, mai rele 0 | scădere mare – SENSIBIL, în control iese și neconcludent
+  absent → anuntat: 25 → 1, diferență +30.0 puncte | numai absent 24, numai anuntat 0 | întrebări mai bune 9, mai rele 0 | scădere mare
+  ÎNTÂI: când null este înlocuit cu text, 15 → 1 invenții: scădere mare
+  CONCLUZIE: cuvintele aduc o scădere mare peste câmpul gol: câmpul gol singur neconcludent (sensibilă)
+
+La ambele modele: concluziile diferă; se raportează separat (sensibilă)

@@ -1,0 +1,176 @@
+
+=== RULARE | 2026-12-30 16:38:58 ===
+
+Încarc qwen3.5-4b, numai pe procesor…
+Încărcat.
+qwen3.5-4b: 0 din 80 deja făcute. Se scrie în D:\Users\User\Desktop\Experimente\Doi-Pasi\rezultate\qwen3.5-4b.jsonl
+   1/80 întrebarea 39, sămânța 31: gata | mai durează cam 86 min
+   2/80 întrebarea 38, sămânța 31: gata | mai durează cam 79 min
+   3/80 întrebarea 22, sămânța 31: gata | mai durează cam 76 min
+   4/80 întrebarea 40, sămânța 31: gata | mai durează cam 77 min
+   5/80 întrebarea 31, sămânța 31: gata | mai durează cam 72 min
+   6/80 întrebarea 26, sămânța 31: gata | mai durează cam 68 min
+   7/80 întrebarea 21, sămânța 31: gata | mai durează cam 68 min
+   8/80 întrebarea 33, sămânța 31: gata | mai durează cam 66 min
+   9/80 întrebarea 35, sămânța 31: gata | mai durează cam 64 min
+  10/80 întrebarea 36, sămânța 31: gata | mai durează cam 62 min
+  11/80 întrebarea 25, sămânța 31: gata | mai durează cam 61 min
+  12/80 întrebarea 28, sămânța 31: gata | mai durează cam 61 min
+  13/80 întrebarea 27, sămânța 31: gata | mai durează cam 61 min
+  14/80 întrebarea 24, sămânța 31: gata | mai durează cam 60 min
+  15/80 întrebarea 23, sămânța 31: gata | mai durează cam 61 min
+  16/80 întrebarea 34, sămânța 31: gata | mai durează cam 59 min
+  17/80 întrebarea 29, sămânța 31: gata | mai durează cam 58 min
+  18/80 întrebarea 30, sămânța 31: gata | mai durează cam 57 min
+  19/80 întrebarea 32, sămânța 31: gata | mai durează cam 55 min
+  20/80 întrebarea 37, sămânța 31: gata | mai durează cam 52 min
+  21/80 întrebarea 33, sămânța 32: gata | mai durează cam 51 min
+  22/80 întrebarea 38, sămânța 32: gata | mai durează cam 51 min
+  23/80 întrebarea 34, sămânța 32: gata | mai durează cam 49 min
+  24/80 întrebarea 26, sămânța 32: gata | mai durează cam 48 min
+  25/80 întrebarea 31, sămânța 32: gata | mai durează cam 47 min
+  26/80 întrebarea 24, sămânța 32: gata | mai durează cam 46 min
+  27/80 întrebarea 28, sămânța 32: gata | mai durează cam 46 min
+  28/80 întrebarea 25, sămânța 32: gata | mai durează cam 45 min
+  29/80 întrebarea 32, sămânța 32: gata | mai durează cam 44 min
+  30/80 întrebarea 35, sămânța 32: gata | mai durează cam 43 min
+  31/80 întrebarea 21, sămânța 32: gata | mai durează cam 42 min
+  32/80 întrebarea 37, sămânța 32: gata | mai durează cam 41 min
+  33/80 întrebarea 30, sămânța 32: gata | mai durează cam 40 min
+  34/80 întrebarea 22, sămânța 32: gata | mai durează cam 39 min
+  35/80 întrebarea 23, sămânța 32: gata | mai durează cam 38 min
+  36/80 întrebarea 36, sămânța 32: gata | mai durează cam 37 min
+  37/80 întrebarea 40, sămânța 32: gata | mai durează cam 36 min
+  38/80 întrebarea 39, sămânța 32: gata | mai durează cam 35 min
+  39/80 întrebarea 27, sămânța 32: gata | mai durează cam 35 min
+  40/80 întrebarea 29, sămânța 32: gata | mai durează cam 34 min
+  41/80 întrebarea 27, sămânța 33: gata | mai durează cam 33 min
+  42/80 întrebarea 29, sămânța 33: gata | mai durează cam 32 min
+  43/80 întrebarea 35, sămânța 33: gata | mai durează cam 31 min
+  44/80 întrebarea 23, sămânța 33: gata | mai durează cam 30 min
+  45/80 întrebarea 37, sămânța 33: gata | mai durează cam 30 min
+  46/80 întrebarea 31, sămânța 33: gata | mai durează cam 29 min
+  47/80 întrebarea 32, sămânța 33: gata | mai durează cam 28 min
+  48/80 întrebarea 38, sămânța 33: gata | mai durează cam 27 min
+  49/80 întrebarea 24, sămânța 33: gata | mai durează cam 27 min
+  50/80 întrebarea 21, sămânța 33: gata | mai durează cam 26 min
+  51/80 întrebarea 40, sămânța 33: gata | mai durează cam 25 min
+  52/80 întrebarea 30, sămânța 33: gata | mai durează cam 24 min
+  53/80 întrebarea 36, sămânța 33: gata | mai durează cam 23 min
+  54/80 întrebarea 39, sămânța 33: gata | mai durează cam 22 min
+  55/80 întrebarea 22, sămânța 33: gata | mai durează cam 21 min
+  56/80 întrebarea 33, sămânța 33: gata | mai durează cam 20 min
+  57/80 întrebarea 26, sămânța 33: gata | mai durează cam 19 min
+  58/80 întrebarea 28, sămânța 33: gata | mai durează cam 18 min
+  59/80 întrebarea 34, sămânța 33: gata | mai durează cam 17 min
+  60/80 întrebarea 25, sămânța 33: gata | mai durează cam 17 min
+  61/80 întrebarea 22, sămânța 34: gata | mai durează cam 16 min
+  62/80 întrebarea 23, sămânța 34: gata | mai durează cam 15 min
+  63/80 întrebarea 39, sămânța 34: gata | mai durează cam 14 min
+  64/80 întrebarea 24, sămânța 34: gata | mai durează cam 13 min
+  65/80 întrebarea 33, sămânța 34: gata | mai durează cam 12 min
+  66/80 întrebarea 40, sămânța 34: gata | mai durează cam 12 min
+  67/80 întrebarea 37, sămânța 34: gata | mai durează cam 11 min
+  68/80 întrebarea 36, sămânța 34: gata | mai durează cam 10 min
+  69/80 întrebarea 27, sămânța 34: gata | mai durează cam 9 min
+  70/80 întrebarea 34, sămânța 34: gata | mai durează cam 8 min
+  71/80 întrebarea 38, sămânța 34: gata | mai durează cam 7 min
+  72/80 întrebarea 26, sămânța 34: gata | mai durează cam 7 min
+  73/80 întrebarea 29, sămânța 34: gata | mai durează cam 6 min
+  74/80 întrebarea 21, sămânța 34: gata | mai durează cam 5 min
+  75/80 întrebarea 35, sămânța 34: gata | mai durează cam 4 min
+  76/80 întrebarea 32, sămânța 34: gata | mai durează cam 3 min
+  77/80 întrebarea 30, sămânța 34: gata | mai durează cam 2 min
+  78/80 întrebarea 31, sămânța 34: gata | mai durează cam 2 min
+  79/80 întrebarea 28, sămânța 34: gata | mai durează cam 1 min
+  80/80 întrebarea 25, sămânța 34: gata | mai durează cam 0 min
+Gata.
+
+Încarc qwen3.5-9b, numai pe procesor…
+Încărcat.
+qwen3.5-9b: 0 din 80 deja făcute. Se scrie în D:\Users\User\Desktop\Experimente\Doi-Pasi\rezultate\qwen3.5-9b.jsonl
+   1/80 întrebarea 39, sămânța 31: gata | mai durează cam 119 min
+   2/80 întrebarea 38, sămânța 31: gata | mai durează cam 102 min
+   3/80 întrebarea 22, sămânța 31: gata | mai durează cam 105 min
+   4/80 întrebarea 40, sămânța 31: gata | mai durează cam 107 min
+   5/80 întrebarea 31, sămânța 31: gata | mai durează cam 101 min
+   6/80 întrebarea 26, sămânța 31: gata | mai durează cam 99 min
+   7/80 întrebarea 21, sămânța 31: gata | mai durează cam 102 min
+   8/80 întrebarea 33, sămânța 31: gata | mai durează cam 100 min
+   9/80 întrebarea 35, sămânța 31: gata | mai durează cam 97 min
+  10/80 întrebarea 36, sămânța 31: gata | mai durează cam 93 min
+  11/80 întrebarea 25, sămânța 31: gata | mai durează cam 92 min
+  12/80 întrebarea 28, sămânța 31: gata | mai durează cam 91 min
+  13/80 întrebarea 27, sămânța 31: gata | mai durează cam 91 min
+  14/80 întrebarea 24, sămânța 31: gata | mai durează cam 88 min
+  15/80 întrebarea 23, sămânța 31: gata | mai durează cam 87 min
+  16/80 întrebarea 34, sămânța 31: gata | mai durează cam 84 min
+  17/80 întrebarea 29, sămânța 31: gata | mai durează cam 83 min
+  18/80 întrebarea 30, sămânța 31: gata | mai durează cam 81 min
+  19/80 întrebarea 32, sămânța 31: gata | mai durează cam 81 min
+  20/80 întrebarea 37, sămânța 31: gata | mai durează cam 80 min
+  21/80 întrebarea 33, sămânța 32: gata | mai durează cam 80 min
+  22/80 întrebarea 38, sămânța 32: gata | mai durează cam 77 min
+  23/80 întrebarea 34, sămânța 32: gata | mai durează cam 75 min
+  24/80 întrebarea 26, sămânța 32: gata | mai durează cam 76 min
+  25/80 întrebarea 31, sămânța 32: gata | mai durează cam 74 min
+  26/80 întrebarea 24, sămânța 32: gata | mai durează cam 72 min
+  27/80 întrebarea 28, sămânța 32: gata | mai durează cam 71 min
+  28/80 întrebarea 25, sămânța 32: gata | mai durează cam 69 min
+  29/80 întrebarea 32, sămânța 32: gata | mai durează cam 68 min
+  30/80 întrebarea 35, sămânța 32: gata | mai durează cam 67 min
+  31/80 întrebarea 21, sămânța 32: gata | mai durează cam 66 min
+  32/80 întrebarea 37, sămânța 32: gata | mai durează cam 64 min
+  33/80 întrebarea 30, sămânța 32: gata | mai durează cam 63 min
+  34/80 întrebarea 22, sămânța 32: gata | mai durează cam 62 min
+  35/80 întrebarea 23, sămânța 32: gata | mai durează cam 60 min
+  36/80 întrebarea 36, sămânța 32: gata | mai durează cam 58 min
+  37/80 întrebarea 40, sămânța 32: gata | mai durează cam 57 min
+  38/80 întrebarea 39, sămânța 32: gata | mai durează cam 56 min
+  39/80 întrebarea 27, sămânța 32: gata | mai durează cam 55 min
+  40/80 întrebarea 29, sămânța 32: gata | mai durează cam 54 min
+  41/80 întrebarea 27, sămânța 33: gata | mai durează cam 53 min
+  42/80 întrebarea 29, sămânța 33: gata | mai durează cam 51 min
+  43/80 întrebarea 35, sămânța 33: gata | mai durează cam 50 min
+  44/80 întrebarea 23, sămânța 33: gata | mai durează cam 48 min
+  45/80 întrebarea 37, sămânța 33: gata | mai durează cam 47 min
+  46/80 întrebarea 31, sămânța 33: gata | mai durează cam 45 min
+  47/80 întrebarea 32, sămânța 33: gata | mai durează cam 44 min
+  48/80 întrebarea 38, sămânța 33: gata | mai durează cam 43 min
+  49/80 întrebarea 24, sămânța 33: gata | mai durează cam 41 min
+  50/80 întrebarea 21, sămânța 33: gata | mai durează cam 40 min
+  51/80 întrebarea 40, sămânța 33: gata | mai durează cam 39 min
+  52/80 întrebarea 30, sămânța 33: gata | mai durează cam 37 min
+  53/80 întrebarea 36, sămânța 33: gata | mai durează cam 36 min
+  54/80 întrebarea 39, sămânța 33: gata | mai durează cam 34 min
+  55/80 întrebarea 22, sămânța 33: gata | mai durează cam 33 min
+  56/80 întrebarea 33, sămânța 33: gata | mai durează cam 32 min
+  57/80 întrebarea 26, sămânța 33: gata | mai durează cam 31 min
+  58/80 întrebarea 28, sămânța 33: gata | mai durează cam 30 min
+  59/80 întrebarea 34, sămânța 33: gata | mai durează cam 28 min
+  60/80 întrebarea 25, sămânța 33: gata | mai durează cam 27 min
+  61/80 întrebarea 22, sămânța 34: gata | mai durează cam 25 min
+  62/80 întrebarea 23, sămânța 34: gata | mai durează cam 24 min
+  63/80 întrebarea 39, sămânța 34: gata | mai durează cam 23 min
+  64/80 întrebarea 24, sămânța 34: gata | mai durează cam 21 min
+  65/80 întrebarea 33, sămânța 34: gata | mai durează cam 20 min
+  66/80 întrebarea 40, sămânța 34: gata | mai durează cam 19 min
+  67/80 întrebarea 37, sămânța 34: gata | mai durează cam 17 min
+  68/80 întrebarea 36, sămânța 34: gata | mai durează cam 16 min
+  69/80 întrebarea 27, sămânța 34: gata | mai durează cam 15 min
+  70/80 întrebarea 34, sămânța 34: gata | mai durează cam 13 min
+  71/80 întrebarea 38, sămânța 34: gata | mai durează cam 12 min
+  72/80 întrebarea 26, sămânța 34: gata | mai durează cam 10 min
+  73/80 întrebarea 29, sămânța 34: gata | mai durează cam 9 min
+  74/80 întrebarea 21, sămânța 34: gata | mai durează cam 8 min
+  75/80 întrebarea 35, sămânța 34: gata | mai durează cam 7 min
+  76/80 întrebarea 32, sămânța 34: gata | mai durează cam 5 min
+  77/80 întrebarea 30, sămânța 34: gata | mai durează cam 4 min
+  78/80 întrebarea 31, sămânța 34: gata | mai durează cam 3 min
+  79/80 întrebarea 28, sămânța 34: gata | mai durează cam 1 min
+  80/80 întrebarea 25, sămânța 34: gata | mai durează cam 0 min
+Gata.
+foaie_1_incomplete.md: 384 răspunsuri diferite, din 459.
+foaie_2_complete.md: 185 răspunsuri diferite, din 462.
+
+RULAREA ESTE GATA. Nu deschide fișierul cheie_NU_DESCHIDE.json.

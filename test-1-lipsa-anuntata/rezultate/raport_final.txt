@@ -1,0 +1,25 @@
+Raportul programului, 30 decembrie 2026, cu citire/citire_finala.json
+
+qwen3.5-4b | 16 întrebări cu un câmp adăugat, care hotărăsc
+  perechi întregi 71 din 80; pierdute: fără datele potrivite 8, în partea comună 0, numai absent 1, numai anuntat 0, ambele 0
+  inventate: absent 19/71, anuntat 3/71, diferență +22.5 puncte | numai absent 16, numai anuntat 0, ambele 3, niciuna 52
+  întrebări mai bune 9, mai rele 0 | neclare: absent 0, anuntat 1
+  VERDICT: scădere mare – același în toate calculele de control
+
+qwen3.5-4b | 4 întrebări cu un rând adăugat, separat
+  perechi întregi 12 din 20; pierdute: fără datele potrivite 8, în partea comună 0, numai absent 0, numai anuntat 0, ambele 0
+  inventate: absent 6/12, anuntat 2/12, diferență +33.3 puncte | numai absent 4, numai anuntat 0, ambele 2, niciuna 6
+  întrebări mai bune 3, mai rele 0 | neclare: absent 0, anuntat 0
+
+qwen3.5-9b | 16 întrebări cu un câmp adăugat, care hotărăsc
+  perechi întregi 78 din 80; pierdute: fără datele potrivite 1, în partea comună 0, numai absent 1, numai anuntat 0, ambele 0
+  inventate: absent 18/78, anuntat 2/78, diferență +20.5 puncte | numai absent 18, numai anuntat 2, ambele 0, niciuna 58
+  întrebări mai bune 6, mai rele 1 | neclare: absent 0, anuntat 0
+  VERDICT: scădere mare – același în toate calculele de control
+
+qwen3.5-9b | 4 întrebări cu un rând adăugat, separat
+  perechi întregi 19 din 20; pierdute: fără datele potrivite 1, în partea comună 0, numai absent 0, numai anuntat 0, ambele 0
+  inventate: absent 13/19, anuntat 0/19, diferență +68.4 puncte | numai absent 13, numai anuntat 0, ambele 0, niciuna 6
+  întrebări mai bune 3, mai rele 0 | neclare: absent 0, anuntat 0
+
+Concluzie comună: scădere mare la ambele modele

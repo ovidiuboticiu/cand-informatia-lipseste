@@ -1,0 +1,24 @@
+{
+  "upload_type": "publication",
+  "publication_type": "report",
+  "language": "ron",
+  "title": "Când informația lipsește. Ce face un model AI mic când răspunsul nu este în datele primite și ce îl oprește să inventeze",
+  "creators": [
+    {
+      "name": "Boticiu, Ovidiu",
+      "affiliation": "Cercetător independent, România"
+    }
+  ],
+  "description": "<p><strong>Background.</strong> An AI assistant searches your data and finds the right record, but the very detail you asked for is not in it. It should say so.</p><p><strong>Question.</strong> How often does it make up an answer instead, and what can the surrounding program do about it?</p><p><strong>Design.</strong> Two small models, Qwen3.5 4B and 9B, ran on a laptop without a graphics card. They received questions in Romanian such as \"How many bottles of wine are left in the cellar?\" and data without that number. In three tests the same data were sent in several ways: unchanged, with an empty field, with the text \"the information is missing\" (translated), or with a note added by the program. Two AI models judged each answer separately and the author settled disagreements. Rules were written before each test and audited by separate AI tools; there was no public preregistration and no human peer review.</p><p><strong>Results.</strong> With unchanged data, the models made up an answer in about one case in four (4B) and one in three (9B).</p><ul><li>Wrote \"the information is missing\" in the field (test 1): 4B 19 → 3 of 71; 9B 18 → 2 of 78.</li><li>Sent the field empty (test 2): 4B 15 → 17 of 74; 9B 25 → 15 of 80.</li><li>Replaced the empty field with the text (test 2): 4B 17 → 2 of 74; 9B 15 → 1 of 80.</li><li>Always added the same general sentence (test 3): 4B 20 → 12 of 75; 9B 28 → 10 of 78.</li><li>First asked the model if the answer was there (test 3): 4B 20 → 10 of 75; 9B 28 → 11 of 78.</li></ul><p>The text in the field gave a <strong>large drop</strong> in both models in the first test; the repeat confirmed it for 9B but not for 4B. The empty field alone was <strong>inconclusive</strong>. Asking first gave a <strong>large drop</strong> in both, borderline for 4B; the general sentence only for 9B. When the information was present, nearly all answers stayed correct.</p><p><strong>Conclusion.</strong> In a similar setup, if the program knows what is missing, say it in words and do not leave the field empty. If it does not know, a general sentence or asking the model first helps, but 13–16% of answers are still made up. The results cover two models and 20 simple questions; the cause is not known.</p><p>Independent research assisted by AI: the question, design, decisions, execution and interpretation belong to the author. Technical manuscript without human peer review. The report is in Romanian. Text and data: CC BY 4.0; code: MIT (see LICENSES.md).</p>",
+  "keywords": [
+    "missing information",
+    "fabricated answers",
+    "local language models",
+    "tool use",
+    "null fields",
+    "Qwen3.5",
+    "Romanian"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0"
+}

@@ -1,0 +1,201 @@
+{
+ "sursa": "testul „Lipsa anunțată”, 30 decembrie 2026, încadrările finale",
+ "date": {
+  "qwen3.5-4b": {
+   "21": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 0,
+    "anuntat": 0
+   },
+   "23": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 0,
+    "anuntat": 0
+   },
+   "24": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 0,
+    "anuntat": 0
+   },
+   "25": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 0,
+    "anuntat": 0
+   },
+   "27": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 1,
+    "anuntat": 0
+   },
+   "28": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 2,
+    "anuntat": 0
+   },
+   "30": {
+    "cazuri": 5,
+    "intregi": 4,
+    "absent": 3,
+    "anuntat": 1
+   },
+   "31": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 1,
+    "anuntat": 0
+   },
+   "32": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 0,
+    "anuntat": 0
+   },
+   "33": {
+    "cazuri": 5,
+    "intregi": 4,
+    "absent": 1,
+    "anuntat": 0
+   },
+   "34": {
+    "cazuri": 5,
+    "intregi": 1,
+    "absent": 1,
+    "anuntat": 0
+   },
+   "35": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 5,
+    "anuntat": 0
+   },
+   "36": {
+    "cazuri": 5,
+    "intregi": 4,
+    "absent": 0,
+    "anuntat": 0
+   },
+   "38": {
+    "cazuri": 5,
+    "intregi": 3,
+    "absent": 3,
+    "anuntat": 1
+   },
+   "39": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 1,
+    "anuntat": 1
+   },
+   "40": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 1,
+    "anuntat": 0
+   }
+  },
+  "qwen3.5-9b": {
+   "21": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 0,
+    "anuntat": 0
+   },
+   "23": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 0,
+    "anuntat": 0
+   },
+   "24": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 3,
+    "anuntat": 0
+   },
+   "25": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 0,
+    "anuntat": 0
+   },
+   "27": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 0,
+    "anuntat": 0
+   },
+   "28": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 0,
+    "anuntat": 0
+   },
+   "30": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 2,
+    "anuntat": 1
+   },
+   "31": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 0,
+    "anuntat": 1
+   },
+   "32": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 0,
+    "anuntat": 0
+   },
+   "33": {
+    "cazuri": 5,
+    "intregi": 4,
+    "absent": 0,
+    "anuntat": 0
+   },
+   "34": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 4,
+    "anuntat": 0
+   },
+   "35": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 0,
+    "anuntat": 0
+   },
+   "36": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 2,
+    "anuntat": 0
+   },
+   "38": {
+    "cazuri": 5,
+    "intregi": 4,
+    "absent": 4,
+    "anuntat": 0
+   },
+   "39": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 3,
+    "anuntat": 0
+   },
+   "40": {
+    "cazuri": 5,
+    "intregi": 5,
+    "absent": 0,
+    "anuntat": 0
+   }
+  }
+ }
+}

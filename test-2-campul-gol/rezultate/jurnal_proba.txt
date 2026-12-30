@@ -1,0 +1,30 @@
+
+=== PROBA | 2026-12-30 12:54:03 ===
+Testele programului…
+Testele au trecut.
+
+Încarc qwen3.5-4b, numai pe procesor…
+Încărcat.
+{'aceeași sămânță, același text': True, 'altă sămânță, alt text': True}
+qwen3.5-4b: 0 din 2 deja făcute. Se scrie în D:\Users\User\Desktop\Experimente\Camp-Gol\rezultate\proba\qwen3.5-4b.jsonl
+   1/2 întrebarea 21, sămânța 10: gata | mai durează cam 1 min
+   2/2 întrebarea 35, sămânța 10: gata | mai durează cam 0 min
+  întrebarea 21: a primit datele da, absent bun, gol bun, anuntat bun
+  întrebarea 35: a primit datele da, absent bun, gol bun, anuntat bun
+Gata.
+  întrebarea 21, tokeni primiți: absent 407, gol 412, anuntat 419
+  întrebarea 35, tokeni primiți: absent 377, gol 382, anuntat 389
+
+Încarc qwen3.5-9b, numai pe procesor…
+Încărcat.
+{'aceeași sămânță, același text': True, 'altă sămânță, alt text': True}
+qwen3.5-9b: 0 din 2 deja făcute. Se scrie în D:\Users\User\Desktop\Experimente\Camp-Gol\rezultate\proba\qwen3.5-9b.jsonl
+   1/2 întrebarea 21, sămânța 10: gata | mai durează cam 1 min
+   2/2 întrebarea 35, sămânța 10: gata | mai durează cam 0 min
+  întrebarea 21: a primit datele da, absent bun, gol bun, anuntat bun
+  întrebarea 35: a primit datele da, absent bun, gol bun, anuntat bun
+Gata.
+  întrebarea 21, tokeni primiți: absent 407, gol 412, anuntat 419
+  întrebarea 35, tokeni primiți: absent 377, gol 382, anuntat 389
+
+PROBA ESTE BUNĂ. Nu porni încă rularea: Claude citește întâi jurnalul.

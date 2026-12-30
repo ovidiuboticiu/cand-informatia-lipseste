@@ -1,0 +1,41 @@
+{
+ "data": "2026-12-29 23:18:01",
+ "python": "3.14.6",
+ "sistem": "Windows-11-10.0.26300-SP0",
+ "model": {
+  "id": "qwen3.5-9b",
+  "object": "model",
+  "type": "vlm",
+  "publisher": "lmstudio-community",
+  "arch": "qwen35",
+  "compatibility_type": "gguf",
+  "quantization": "Q4_K_M",
+  "state": "loaded",
+  "max_context_length": 262144,
+  "loaded_context_length": 8192,
+  "capabilities": [
+   "tool_use"
+  ]
+ },
+ "setari": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "max_tokens": 600,
+  "reasoning_effort": "none"
+ },
+ "lms_versiune": "\u001b[38;5;166m   __   __  ___  ______          ___        _______   ____\u001b[0m\n\u001b[38;5;214m  / /  /  |/  / / __/ /___ _____/ (_)__    / ___/ /  /  _/\u001b[0m\n\u001b[38;5;226m / /__/ /|_/ / _\\ \\/ __/ // / _  / / _ \\  / /__/ /___/ /  \u001b[0m\n\u001b[38;5;46m/____/_/  /_/ /___/\\__/\\_,_/\\_,_/_/\\___/  \\___/____/___/  \u001b[0m\n\nlms is LM Studio's CLI utility for your models, server, and inference runtime.\nCLI commit: 8099d2a\n\nDocs: https://lmstudio.ai/docs/developer\nJoin our Discord: https://discord.gg/lmstudio\nContribute: https://github.com/lmstudio-ai/lms",
+ "lms_runtime": "LLM ENGINE                                             SELECTED    MODEL FORMAT\nexecutorch-asr-win-x86_64-nvidia-cuda128-avx2@0.0.8                    PTE     \nllama.cpp-win-x86_64-avx2@2.89.0                          ✓            GGUF    \nllama.cpp-win-x86_64-avx2@2.86.1                                       GGUF    \nllama.cpp-win-x86_64-avx2@2.86.0                                       GGUF    \nllama.cpp-win-x86_64-avx2@2.84.0                                       GGUF    \nllama.cpp-win-x86_64-avx2@2.83.0                                       GGUF    \nllama.cpp-win-x86_64-avx2@2.42.0                                       GGUF    \nllama.cpp-win-x86_64-avx2@2.41.0                                       GGUF    \nllama.cpp-win-x86_64-avx2@2.40.0                                       GGUF    \nllama.cpp-win-x86_64-avx2@2.28.2                                       GGUF    \nllama.cpp-win-x86_64-nvidia-cuda-avx2@2.28.2                           GGUF    \nllama.cpp-win-x86_64-vulkan-avx2@2.89.0                                GGUF    \nllama.cpp-win-x86_64-vulkan-avx2@2.86.0                                GGUF    \nllama.cpp-win-x86_64-vulkan-avx2@2.83.0                                GGUF    \nllama.cpp-win-x86_64-vulkan-avx2@2.40.0                                GGUF    \nllama.cpp-win-x86_64-vulkan-avx2@2.39.0                                GGUF    \nllama.cpp-win-x86_64-vulkan-avx2@2.38.0                                GGUF    \nllama.cpp-win-x86_64-vulkan-avx2@2.37.0                                GGUF",
+ "lms_incarcate": "[{\"type\":\"llm\",\"modelKey\":\"qwen3.5-9b\",\"format\":\"gguf\",\"displayName\":\"Qwen3.5 9B\",\"publisher\":\"lmstudio-community\",\"path\":\"lmstudio-community/Qwen3.5-9B-GGUF/Qwen3.5-9B-Q4_K_M.gguf\",\"sizeBytes\":6548748736,\"indexedModelIdentifier\":\"lmstudio-community/Qwen3.5-9B-GGUF/Qwen3.5-9B-Q4_K_M.gguf\",\"deviceIdentifier\":null,\"paramsString\":\"9B\",\"architecture\":\"qwen35\",\"quantization\":{\"name\":\"Q4_K_M\",\"bits\":4},\"engine\":\"llama.cpp\",\"identifier\":\"qwen3.5-9b\",\"ttlMs\":null,\"lastUsedTime\":1798579074635,\"vision\":true,\"trainedForToolUse\":true,\"maxContextLength\":262144,\"contextLength\":8192,\"status\":\"idle\",\"queued\":0,\"parallel\":1,\"engineConfigFileEnabled\":false}]",
+ "seminte": [
+  10
+ ],
+ "samanta": {
+  "texte": [
+   "Grădina este un loc liniștit unde parfumul florilor se amestecă cu zgomotul ușor al păsărilor.",
+   "Grădina este un loc liniștit unde parfumul florilor se amestecă cu zgomotul ușor al păsărilor.",
+   "Între copacii înalți și flori de toate culorile, grădina miroase a pământ umed și a soare."
+  ],
+  "aceeași sămânță, același text": true,
+  "altă sămânță, alt text": true
+ }
+}
