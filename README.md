@@ -1,5 +1,7 @@
 # Când informația lipsește
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25867979.svg)](https://doi.org/10.5281/zenodo.25867979)
+
 **Summary (English, AI-assisted translation; the Romanian text is authoritative).** *When the data a small AI model receives do not contain the answer, how often does it make one up, and what can the surrounding program do about it?* Qwen3.5 4B and 9B (LM Studio, CPU only, reasoning off) received 20 everyday questions in Romanian and the right record, without the requested detail. In three tests the same record was sent in several ways. Rules were written before each test in a private repository and audited by separate AI tools; there was no public preregistration and no human peer review.
 
 - **With the record unchanged,** 4B made up an answer in 60 of 232 runs and 9B in 84 of 255 (repeated runs of the same 20 questions).
@@ -82,3 +84,7 @@ Cercetare independentă, asistată de AI: întrebarea, designul, deciziile, rula
 ## Licențe
 
 Textele și datele: CC BY 4.0. Codul: MIT. Detalii în [LICENSES.md](LICENSES.md).
+
+## Citare
+
+Boticiu, O. (2027). *Când informația lipsește. Ce face un model AI mic când răspunsul nu este în datele primite și ce îl oprește să inventeze* (v1.0-raport-final) [Raport tehnic]. Zenodo. https://doi.org/10.5281/zenodo.25867979
